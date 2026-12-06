@@ -1,0 +1,3068 @@
+openjdk version "27.0.1.1" 2026-11-17
+OpenJDK Runtime Environment (build 27.0.1.1)
+OpenJDK 64-Bit Server VM (build 27.0.1.1, mixed mode)
+INFO  Using log config file: jar:file:/opt/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/andrew/.config/ghidra/ghidra_12.2_DEV/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/andrew/.config/ghidra/ghidra_12.2_DEV/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (1482 ms) (ClassSearcher)  
+WARNING: Final field name in class ghidra.util.charset.CharsetInfo has been mutated reflectively by class com.google.gson.internal.bind.ReflectiveTypeAdapterFactory$2 in unnamed module @2fb3536e (file:/opt/ghidra/Ghidra/Framework/Generic/lib/gson-2.13.2.jar)
+WARNING: Use --enable-final-field-mutation=ALL-UNNAMED to avoid a warning
+WARNING: Mutating final fields will be blocked in a future release unless final field mutation is enabled
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 113 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 113 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (4183 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 188 extension points (87 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Swift/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/andrew/Projects/mp3/firmware-re/src/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating temporary project: /home/andrew/Projects/mp3/firmware-re/work/ghidra/fat32n (HeadlessAnalyzer)  
+INFO  Creating project: /home/andrew/Projects/mp3/firmware-re/work/ghidra/fat32n (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /home/andrew/Projects/mp3/firmware-re/work/ghidra/fat32n (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///home/andrew/Projects/mp3/firmware-re/work/fat32n/FAT32N.elf (HeadlessAnalyzer)  
+WARN  Using unknown opinion: Executable and Linking Format (ELF), ARM:LE:32:v7:default (LcsHintLoadSpecChooser)  
+INFO  Using Loader: Executable and Linking Format (ELF) (ProgramLoader)  
+INFO  Using Language/Compiler: ARM:LE:32:v7:default (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///home/andrew/Projects/mp3/firmware-re/work/fat32n/FAT32N.elf?MD5=28455ccab3f87ecef04d55221ef65a58...
+Truncating block load for segment_1 which exceeds file length
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///home/andrew/Projects/mp3/firmware-re/work/fat32n/FAT32N.elf (HeadlessAnalyzer)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+INFO  Packed database cache: /var/tmp/andrew-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib (ApplyDataArchiveAnalyzer)  
+INFO  No functions detected that make variadic function calls with format strings containing format specifiers (FormatStringAnalyzer)  
+INFO  -----------------------------------------------------
+    ARM Constant Reference Analyzer            0.166 secs
+    ARM Symbol                                 0.001 secs
+    ASCII Strings                              0.333 secs
+    Apply Data Archives                        0.516 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.004 secs
+    Create Address Tables                      0.007 secs
+    Create Address Tables - One Time           0.026 secs
+    Create Function                            0.052 secs
+    DWARF                                      0.003 secs
+    Data Reference                             0.029 secs
+    Decompiler Switch Analysis                 1.834 secs
+    Demangler GNU                              0.019 secs
+    Disassemble                                0.077 secs
+    Disassemble Entry Points                   0.204 secs
+    Embedded Media                             0.010 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.041 secs
+    Function Start Pre Search                  0.007 secs
+    Function Start Search                      0.091 secs
+    Function Start Search After Code           0.017 secs
+    Function Start Search After Data           0.016 secs
+    Function Start Search delayed - One Time   0.007 secs
+    Non-Returning Functions - Discovered       0.006 secs
+    Non-Returning Functions - Known            0.001 secs
+    Reference                                  0.069 secs
+    Shared Return Calls                        0.005 secs
+    Source Language Support                    0.002 secs
+    Stack                                      0.092 secs
+    Subroutine References                      0.132 secs
+    Variadic Function Signature Override       0.008 secs
+-----------------------------------------------------
+     Total Time   3 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///home/andrew/Projects/mp3/firmware-re/work/fat32n/FAT32N.elf (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DumpAll.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/andrew/Projects/mp3/firmware-re/src/ghidra_scripts/DumpAll.java (HeadlessAnalyzer)  
+INFO  DumpAll.java> === entry @ 00301200 === (GhidraScript)  
+INFO  DumpAll.java> push {r4,r5,r6,r7,r8,r9,r10,lr} (GhidraScript)  
+INFO  DumpAll.java> mov r5,r1 (GhidraScript)  
+INFO  DumpAll.java> sub sp,#0x20 (GhidraScript)  
+INFO  DumpAll.java> mov r6,r0 (GhidraScript)  
+INFO  DumpAll.java> mov r1,r2 (GhidraScript)  
+INFO  DumpAll.java> ldr r4,[r6,#0x8] (GhidraScript)  
+INFO  DumpAll.java> mov.w r8,#0x0 (GhidraScript)  
+INFO  DumpAll.java> strb.w r8,[r4,#0x1] (GhidraScript)  
+INFO  DumpAll.java> movs r7,#0x7 (GhidraScript)  
+INFO  DumpAll.java> cmp r5,#0x2f (GhidraScript)  
+INFO  DumpAll.java> beq 0x003012ae (GhidraScript)  
+INFO  DumpAll.java> cmp r5,#0x3a (GhidraScript)  
+INFO  DumpAll.java> beq 0x00301234 (GhidraScript)  
+INFO  DumpAll.java> cmp r5,#0x5c (GhidraScript)  
+INFO  DumpAll.java> beq 0x0030123a (GhidraScript)  
+INFO  DumpAll.java> cmp r5,#0x7c (GhidraScript)  
+INFO  DumpAll.java> beq 0x0030124c (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x15 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r4,#0x1] (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r4,#0x1] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00301326 (GhidraScript)  
+INFO  DumpAll.java> b 0x003013b4 (GhidraScript)  
+INFO  DumpAll.java> strb.w r8,[r4,#0x78] (GhidraScript)  
+INFO  DumpAll.java> b 0x0030122c (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r0,[r4,#0x78] (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x00301248 (GhidraScript)  
+INFO  DumpAll.java> subs r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> strb.w r0,[r4,#0x78] (GhidraScript)  
+INFO  DumpAll.java> b 0x0030122c (GhidraScript)  
+INFO  DumpAll.java> strb r7,[r4,#0x1] (GhidraScript)  
+INFO  DumpAll.java> b 0x0030122c (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r0,[r4,#0x78] (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x003012aa (GhidraScript)  
+INFO  DumpAll.java> subs r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> uxtb r0,r0 (GhidraScript)  
+INFO  DumpAll.java> strb.w r0,[r4,#0x78] (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r4,r0, lsl #0x3 (GhidraScript)  
+INFO  DumpAll.java> ldrh r2,[r4,#0x10] (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[r0,#0x34] (GhidraScript)  
+INFO  DumpAll.java> lsls r2,r2,#0x9 (GhidraScript)  
+INFO  DumpAll.java> udiv r2,r1,r2 (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[r0,#0x30] (GhidraScript)  
+INFO  DumpAll.java> mov r0,r6 (GhidraScript)  
+INFO  DumpAll.java> bl 0x0030241c (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x003012a0 (GhidraScript)  
+INFO  DumpAll.java> str r0,[r4,#0x7c] (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r0,[r4,#0x78] (GhidraScript)  
+INFO  DumpAll.java> ldrh r1,[r4,#0x10] (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r4,r0, lsl #0x3 (GhidraScript)  
+INFO  DumpAll.java> lsls r1,r1,#0x9 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r0,#0x34] (GhidraScript)  
+INFO  DumpAll.java> udiv r2,r0,r1 (GhidraScript)  
+INFO  DumpAll.java> mls r0,r1,r2,r0 (GhidraScript)  
+INFO  DumpAll.java> str.w r0,[r4,#0x80] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x6e (GhidraScript)  
+INFO  DumpAll.java> strb.w r0,[r4,#0x85] (GhidraScript)  
+INFO  DumpAll.java> strb.w r8,[r4,#0x84] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> add sp,#0x20 (GhidraScript)  
+INFO  DumpAll.java> pop.w {r4,r5,r6,r7,r8,r9,r10,pc} (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r4,#0x1] (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x003012a6 (GhidraScript)  
+INFO  DumpAll.java> strb r7,[r4,#0x1] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x0030129a (GhidraScript)  
+INFO  DumpAll.java> strb r7,[r4,#0x1] (GhidraScript)  
+INFO  DumpAll.java> b 0x0030122c (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r0,[r4,#0x78] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x8 (GhidraScript)  
+INFO  DumpAll.java> bcs 0x00301382 (GhidraScript)  
+INFO  DumpAll.java> mov.w r9,#0x9 (GhidraScript)  
+INFO  DumpAll.java> cbz r1,0x003012d8 (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x10 (GhidraScript)  
+INFO  DumpAll.java> mov r2,sp (GhidraScript)  
+INFO  DumpAll.java> mov r0,r6 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302f24 (GhidraScript)  
+INFO  DumpAll.java> mov r7,r0 (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0x0 (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x2d (GhidraScript)  
+INFO  DumpAll.java> mov r1,r2 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r2 (GhidraScript)  
+INFO  DumpAll.java> bl 0x0030204c (GhidraScript)  
+INFO  DumpAll.java> mov r10,r0 (GhidraScript)  
+INFO  DumpAll.java> b 0x003012f6 (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r0,[r4,#0x85] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x69 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00301328 (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0x0 (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x2d (GhidraScript)  
+INFO  DumpAll.java> mov r1,r2 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r2 (GhidraScript)  
+INFO  DumpAll.java> bl 0x0030204c (GhidraScript)  
+INFO  DumpAll.java> mov r10,r0 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r6 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302360 (GhidraScript)  
+INFO  DumpAll.java> mov r7,r0 (GhidraScript)  
+INFO  DumpAll.java> cbz r7,0x00301330 (GhidraScript)  
+INFO  DumpAll.java> ldrb r1,[r6,#0x1] (GhidraScript)  
+INFO  DumpAll.java> mov r0,r7 (GhidraScript)  
+INFO  DumpAll.java> bl 0x003029aa (GhidraScript)  
+INFO  DumpAll.java> lsls r0,r0,#0x1b (GhidraScript)  
+INFO  DumpAll.java> bpl 0x00301370 (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r0,[r4,#0x78] (GhidraScript)  
+INFO  DumpAll.java> adds r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> uxtb r0,r0 (GhidraScript)  
+INFO  DumpAll.java> strb.w r0,[r4,#0x78] (GhidraScript)  
+INFO  DumpAll.java> ldrb r1,[r6,#0x1] (GhidraScript)  
+INFO  DumpAll.java> cmp r1,#0x2 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00301344 (GhidraScript)  
+INFO  DumpAll.java> ldrh r1,[r7,#0x1a] (GhidraScript)  
+INFO  DumpAll.java> ldrh r2,[r7,#0x14] (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r4,r0, lsl #0x3 (GhidraScript)  
+INFO  DumpAll.java> add.w r1,r1,r2, lsl #0x10 (GhidraScript)  
+INFO  DumpAll.java> str r1,[r0,#0x30] (GhidraScript)  
+INFO  DumpAll.java> b 0x00301374 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301386 (GhidraScript)  
+INFO  DumpAll.java> strb.w r9,[r4,#0x1] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x0030129a (GhidraScript)  
+INFO  DumpAll.java> strb.w r9,[r4,#0x1] (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0x0 (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x2e (GhidraScript)  
+INFO  DumpAll.java> mov r1,r2 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r10 (GhidraScript)  
+INFO  DumpAll.java> bl 0x0030204c (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x0030129a (GhidraScript)  
+INFO  DumpAll.java> movs r1,#0x6e (GhidraScript)  
+INFO  DumpAll.java> mov r0,r6 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302094 (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x0030135c (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r1,[r4,#0x78] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r0,#0x14] (GhidraScript)  
+INFO  DumpAll.java> add.w r1,r4,r1, lsl #0x3 (GhidraScript)  
+INFO  DumpAll.java> str r0,[r1,#0x30] (GhidraScript)  
+INFO  DumpAll.java> b 0x00301374 (GhidraScript)  
+INFO  DumpAll.java> strb.w r9,[r4,#0x1] (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0x0 (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x2e (GhidraScript)  
+INFO  DumpAll.java> mov r1,r2 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r10 (GhidraScript)  
+INFO  DumpAll.java> bl 0x0030204c (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x0030129a (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x14 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r4,#0x1] (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0x0 (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x2e (GhidraScript)  
+INFO  DumpAll.java> mov r1,r2 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r10 (GhidraScript)  
+INFO  DumpAll.java> bl 0x0030204c (GhidraScript)  
+INFO  DumpAll.java> b 0x0030122c (GhidraScript)  
+INFO  DumpAll.java> strb r7,[r4,#0x1] (GhidraScript)  
+INFO  DumpAll.java> b 0x0030122c (GhidraScript)  
+INFO  DumpAll.java> cmp r5,#0x7c (GhidraScript)  
+INFO  DumpAll.java> beq 0x003013b4 (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r0,[r4,#0x78] (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r4,r0, lsl #0x3 (GhidraScript)  
+INFO  DumpAll.java> str.w r8,[r0,#0x34] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0xe0 (GhidraScript)  
+INFO  DumpAll.java> adds r4,#0x78 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r4,#0xc] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x69 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r4,#0xd] (GhidraScript)  
+INFO  DumpAll.java> str.w r8,[r4,#0x8] (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r0,[r4],#-0x78 (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r4,r0, lsl #0x3 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r0,#0x30] (GhidraScript)  
+INFO  DumpAll.java> str r0,[r4,#0x7c] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> b 0x0030129a (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x0030129a (GhidraScript)  
+INFO  DumpAll.java> 
+undefined4 entry(int param_1,int param_2,int param_3)
+
+{
+  byte bVar1;
+  int iVar2;
+  uint uVar3;
+  int iVar4;
+  undefined4 uVar5;
+  uint uVar6;
+  int iVar7;
+  undefined1 auStack_40 [32];
+  
+  iVar7 = *(int *)(param_1 + 8);
+  *(undefined1 *)(iVar7 + 1) = 0;
+  if (param_2 == 0x2f) {
+    if (*(byte *)(iVar7 + 0x78) < 8) {
+      if (param_3 == 0) {
+        if (*(char *)(iVar7 + 0x85) == 'i') {
+          *(undefined1 *)(iVar7 + 1) = 9;
+          return 0;
+        }
+        uVar5 = FUN_0030204c(0,0,0,0x2d);
+        iVar2 = FUN_00302360(param_1);
+      }
+      else {
+        iVar2 = thunk_EXT_FUN_11840094(param_1,param_3,auStack_40,0x10);
+        uVar5 = FUN_0030204c(0,0,0,0x2d);
+      }
+      if (iVar2 == 0) {
+        *(undefined1 *)(iVar7 + 1) = 9;
+        FUN_0030204c(uVar5,0,0,0x2e);
+        return 0;
+      }
+      iVar4 = FUN_003029aa(iVar2,*(undefined1 *)(param_1 + 1));
+      if (iVar4 << 0x1b < 0) {
+        bVar1 = *(char *)(iVar7 + 0x78) + 1;
+        *(byte *)(iVar7 + 0x78) = bVar1;
+        if (*(char *)(param_1 + 1) == '\x02') {
+          iVar2 = FUN_00302094(param_1,0x6e);
+          if (iVar2 == 0) {
+            *(undefined1 *)(iVar7 + 1) = 9;
+            FUN_0030204c(uVar5,0,0,0x2e);
+            return 0;
+          }
+          *(undefined4 *)(iVar7 + (uint)*(byte *)(iVar7 + 0x78) * 8 + 0x30) =
+               *(undefined4 *)(iVar2 + 0x14);
+        }
+        else {
+          *(uint *)(iVar7 + (uint)bVar1 * 8 + 0x30) =
+               CONCAT22(*(undefined2 *)(iVar2 + 0x14),*(undefined2 *)(iVar2 + 0x1a));
+        }
+      }
+      else {
+        *(undefined1 *)(iVar7 + 1) = 0x14;
+      }
+      FUN_0030204c(uVar5,0,0,0x2e);
+    }
+    else {
+      *(undefined1 *)(iVar7 + 1) = 7;
+    }
+  }
+  else if (param_2 == 0x3a) {
+    *(undefined1 *)(iVar7 + 0x78) = 0;
+  }
+  else if (param_2 == 0x5c) {
+    if (*(char *)(iVar7 + 0x78) == '\0') {
+      *(undefined1 *)(iVar7 + 1) = 7;
+    }
+    else {
+      *(char *)(iVar7 + 0x78) = *(char *)(iVar7 + 0x78) + -1;
+    }
+  }
+  else if (param_2 == 0x7c) {
+    if (*(char *)(iVar7 + 0x78) != '\0') {
+      bVar1 = *(char *)(iVar7 + 0x78) - 1;
+      *(byte *)(iVar7 + 0x78) = bVar1;
+      iVar2 = iVar7 + (uint)bVar1 * 8;
+      iVar2 = FUN_0030241c(param_1,*(undefined4 *)(iVar2 + 0x30),
+                           (int)((ulonglong)*(uint *)(iVar2 + 0x34) /
+                                ((ulonglong)*(ushort *)(iVar7 + 0x10) << 9)));
+      if (iVar2 != 0) {
+        *(int *)(iVar7 + 0x7c) = iVar2;
+        uVar6 = (uint)*(ushort *)(iVar7 + 0x10) * 0x200;
+        uVar3 = *(uint *)(iVar7 + (uint)*(byte *)(iVar7 + 0x78) * 8 + 0x34);
+        *(uint *)(iVar7 + 0x80) = uVar3 - uVar6 * (uVar3 / uVar6);
+        *(undefined1 *)(iVar7 + 0x85) = 0x6e;
+        *(undefined1 *)(iVar7 + 0x84) = 0;
+        return 1;
+      }
+      if (*(char *)(iVar7 + 1) == '\0') {
+        *(undefined1 *)(iVar7 + 1) = 7;
+      }
+      return 0;
+    }
+    *(undefined1 *)(iVar7 + 1) = 7;
+  }
+  else {
+    *(undefined1 *)(iVar7 + 1) = 0x15;
+  }
+  if ((*(char *)(iVar7 + 1) == '\0') && (param_2 != 0x7c)) {
+    *(undefined4 *)(iVar7 + (uint)*(byte *)(iVar7 + 0x78) * 8 + 0x34) = 0;
+    *(undefined1 *)(iVar7 + 0x84) = 0xe0;
+    *(undefined1 *)(iVar7 + 0x85) = 0x69;
+    *(undefined4 *)(iVar7 + 0x80) = 0;
+    *(undefined4 *)(iVar7 + 0x7c) =
+         *(undefined4 *)(iVar7 + (uint)*(byte *)(iVar7 + 0x78) * 8 + 0x30);
+    uVar5 = 1;
+  }
+  else {
+    uVar5 = 0;
+  }
+  return uVar5;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_00301904 @ 00301904 === (GhidraScript)  
+INFO  DumpAll.java> push {r0,r1,r2,r3,r4,r5,r6,r7,r8,r9,r10,r11,r12,lr} (GhidraScript)  
+INFO  DumpAll.java> mov r10,r0 (GhidraScript)  
+INFO  DumpAll.java> mov r8,r2 (GhidraScript)  
+INFO  DumpAll.java> ldr.w r0,[r10,#0x8] (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0x0] (GhidraScript)  
+INFO  DumpAll.java> ldr.w r11,[0x00301a70] (GhidraScript)  
+INFO  DumpAll.java> and r0,r8,#0x80000000 (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x0030191e (GhidraScript)  
+INFO  DumpAll.java> mov r11,r8 (GhidraScript)  
+INFO  DumpAll.java> add r1,sp,#0x4 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x0] (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302400 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r10 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302360 (GhidraScript)  
+INFO  DumpAll.java> mov r6,r0 (GhidraScript)  
+INFO  DumpAll.java> cbnz r6,0x00301938 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> add sp,#0x10 (GhidraScript)  
+INFO  DumpAll.java> pop.w {r4,r5,r6,r7,r8,r9,r10,r11,r12,pc} (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r1,[r10,#0x1] (GhidraScript)  
+INFO  DumpAll.java> mov r0,r6 (GhidraScript)  
+INFO  DumpAll.java> bl 0x003029aa (GhidraScript)  
+INFO  DumpAll.java> mov r9,r0 (GhidraScript)  
+INFO  DumpAll.java> ldr r5,[r6,#0x8] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x00301a74] (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r0,#0x0] (GhidraScript)  
+INFO  DumpAll.java> and r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x00301994 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r6,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x2e (GhidraScript)  
+INFO  DumpAll.java> bne 0x00301962 (GhidraScript)  
+INFO  DumpAll.java> add r1,sp,#0x4 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x0] (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302076 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301932 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0xc] (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x00301994 (GhidraScript)  
+INFO  DumpAll.java> movs r1,#0x70 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r10 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302094 (GhidraScript)  
+INFO  DumpAll.java> mov r6,r0 (GhidraScript)  
+INFO  DumpAll.java> cbnz r6,0x0030197e (GhidraScript)  
+INFO  DumpAll.java> add r1,sp,#0x4 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x0] (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302076 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301932 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r6,#0x1] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x2e (GhidraScript)  
+INFO  DumpAll.java> bne 0x00301994 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r6,#0x2] (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x00301994 (GhidraScript)  
+INFO  DumpAll.java> add r1,sp,#0x4 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x0] (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302076 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301932 (GhidraScript)  
+INFO  DumpAll.java> add r1,sp,#0x4 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x0] (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302076 (GhidraScript)  
+INFO  DumpAll.java> and r0,r9,#0x10 (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x10 (GhidraScript)  
+INFO  DumpAll.java> bne 0x003019b2 (GhidraScript)  
+INFO  DumpAll.java> cmp.w r8,#0x1 (GhidraScript)  
+INFO  DumpAll.java> bne 0x003019ae (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x00301a78] (GhidraScript)  
+INFO  DumpAll.java> b 0x00301932 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301932 (GhidraScript)  
+INFO  DumpAll.java> cbnz r5,0x003019b8 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301932 (GhidraScript)  
+INFO  DumpAll.java> bic r5,r5,#0xff000000 (GhidraScript)  
+INFO  DumpAll.java> and r0,r8,#0x80000000 (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x003019e6 (GhidraScript)  
+INFO  DumpAll.java> movs r4,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x003019de (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r1,[r11,r4] (GhidraScript)  
+INFO  DumpAll.java> lsls r0,r4,#0x3 (GhidraScript)  
+INFO  DumpAll.java> lsr.w r0,r5,r0 (GhidraScript)  
+INFO  DumpAll.java> uxtb r0,r0 (GhidraScript)  
+INFO  DumpAll.java> cmp r1,r0 (GhidraScript)  
+INFO  DumpAll.java> beq 0x003019da (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301932 (GhidraScript)  
+INFO  DumpAll.java> adds r0,r4,#0x1 (GhidraScript)  
+INFO  DumpAll.java> uxtb r4,r0 (GhidraScript)  
+INFO  DumpAll.java> cmp r4,#0x4 (GhidraScript)  
+INFO  DumpAll.java> blt 0x003019c6 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r5 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301932 (GhidraScript)  
+INFO  DumpAll.java> movs r4,#0x1 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301a68 (GhidraScript)  
+INFO  DumpAll.java> lsl.w r0,r8,r4 (GhidraScript)  
+INFO  DumpAll.java> and r0,r0,#0x80000000 (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x00301a5a (GhidraScript)  
+INFO  DumpAll.java> subs r0,r4,#0x1 (GhidraScript)  
+INFO  DumpAll.java> ldr.w r0,[r11,r0,lsl #0x2] (GhidraScript)  
+INFO  DumpAll.java> bic r7,r0,#0xff000000 (GhidraScript)  
+INFO  DumpAll.java> cbnz r7,0x00301a04 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301932 (GhidraScript)  
+INFO  DumpAll.java> movw r0,#0x2a2a (GhidraScript)  
+INFO  DumpAll.java> cmp r7,r0 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00301a10 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r5 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301932 (GhidraScript)  
+INFO  DumpAll.java> movw r0,#0x642a (GhidraScript)  
+INFO  DumpAll.java> cmp r7,r0 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00301a24 (GhidraScript)  
+INFO  DumpAll.java> and r0,r9,#0x10 (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x10 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00301a24 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r7 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301932 (GhidraScript)  
+INFO  DumpAll.java> movw r0,#0x662a (GhidraScript)  
+INFO  DumpAll.java> cmp r7,r0 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00301a40 (GhidraScript)  
+INFO  DumpAll.java> and r0,r9,#0x10 (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x10 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00301a40 (GhidraScript)  
+INFO  DumpAll.java> and r0,r9,#0x8 (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x8 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00301a40 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r5 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301932 (GhidraScript)  
+INFO  DumpAll.java> movw r0,#0x4141 (GhidraScript)  
+INFO  DumpAll.java> cmp r7,r0 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00301a5c (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x00301a7c] (GhidraScript)  
+INFO  DumpAll.java> cmp r5,r0 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00301a54 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r7 (GhidraScript)  
+INFO  DumpAll.java> cmp r5,r0 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00301a5c (GhidraScript)  
+INFO  DumpAll.java> orr r0,r5,#0x200000 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301932 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301a64 (GhidraScript)  
+INFO  DumpAll.java> cmp r7,r5 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00301a64 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r5 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301932 (GhidraScript)  
+INFO  DumpAll.java> adds r0,r4,#0x1 (GhidraScript)  
+INFO  DumpAll.java> uxtb r4,r0 (GhidraScript)  
+INFO  DumpAll.java> cmp r4,#0x20 (GhidraScript)  
+INFO  DumpAll.java> blt 0x003019ea (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301932 (GhidraScript)  
+INFO  DumpAll.java> 
+uint FUN_00301904(int param_1,undefined4 param_2,uint param_3,int param_4)
+
+{
+  undefined4 uVar1;
+  char *pcVar2;
+  uint uVar3;
+  int iVar4;
+  uint uVar5;
+  uint uVar6;
+  uint uVar7;
+  uint uVar8;
+  undefined4 uStack_34;
+  uint uStack_30;
+  int local_2c;
+  
+  uVar1 = *(undefined4 *)(param_1 + 8);
+  uVar8 = DAT_00301a70;
+  if ((param_3 & 0x80000000) != 0) {
+    uVar8 = param_3;
+  }
+  uStack_34 = param_2;
+  uStack_30 = param_3;
+  local_2c = param_4;
+  FUN_00302400(uVar1,&uStack_34);
+  pcVar2 = (char *)FUN_00302360(param_1);
+  if (pcVar2 == (char *)0x0) {
+    return 0;
+  }
+  uVar3 = FUN_003029aa(pcVar2,*(undefined1 *)(param_1 + 1));
+  uVar6 = *(uint *)(pcVar2 + 8);
+  if ((*DAT_00301a74 & 1) == 0) {
+    if (*pcVar2 == '.') {
+      FUN_00302076(uVar1,&uStack_34);
+      return 0;
+    }
+    if (local_2c != 0) {
+      iVar4 = FUN_00302094(param_1,0x70);
+      if (iVar4 == 0) {
+        FUN_00302076(uVar1,&uStack_34);
+        return 0;
+      }
+      if ((*(char *)(iVar4 + 1) == '.') && (*(char *)(iVar4 + 2) == '\0')) {
+        FUN_00302076(uVar1,&uStack_34);
+        return 0;
+      }
+    }
+  }
+  FUN_00302076(uVar1,&uStack_34);
+  if ((uVar3 & 0x10) == 0x10) {
+    if (param_3 == 1) {
+      uVar6 = DAT_00301a78;
+    }
+    else {
+      uVar6 = 0;
+    }
+  }
+  else if (uVar6 == 0) {
+    uVar6 = 0;
+  }
+  else {
+    uVar6 = uVar6 & 0xffffff;
+    if ((param_3 & 0x80000000) == 0) {
+      for (uVar5 = 1; uVar5 < 0x20; uVar5 = uVar5 + 1 & 0xff) {
+        if ((param_3 << uVar5 & 0x80000000) != 0) {
+          uVar7 = *(uint *)(uVar8 + (uVar5 - 1) * 4) & 0xffffff;
+          if (uVar7 == 0) {
+            return 0;
+          }
+          if (uVar7 == 0x2a2a) {
+            return uVar6;
+          }
+          if ((uVar7 == 0x642a) && ((uVar3 & 0x10) == 0x10)) {
+            return 0x642a;
+          }
+          if (((uVar7 == 0x662a) && ((uVar3 & 0x10) != 0x10)) && ((uVar3 & 8) != 8)) {
+            return uVar6;
+          }
+          if ((uVar7 == 0x4141) && ((uVar6 == DAT_00301a7c || (uVar6 == 0x4141)))) {
+            return uVar6 | 0x200000;
+          }
+          if (uVar7 == uVar6) {
+            return uVar6;
+          }
+        }
+      }
+      uVar6 = 0;
+    }
+    else {
+      for (uVar3 = 0; uVar3 < 4; uVar3 = uVar3 + 1 & 0xff) {
+        if ((uint)*(byte *)(uVar8 + uVar3) != (uVar6 >> ((uVar3 & 0x1f) << 3) & 0xff)) {
+          return 0;
+        }
+      }
+    }
+  }
+  return uVar6;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_00301a80 @ 00301a80 === (GhidraScript)  
+INFO  DumpAll.java> push {r0,r1,r2,r3,r4,r5,r6,r7,r8,r9,r10,r11,lr} (GhidraScript)  
+INFO  DumpAll.java> sub sp,#0xc (GhidraScript)  
+INFO  DumpAll.java> mov r7,r1 (GhidraScript)  
+INFO  DumpAll.java> mov r4,r3 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0x4] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0xc] (GhidraScript)  
+INFO  DumpAll.java> ldr r6,[r0,#0x8] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r6,#0x1] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x14] (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x00301aa4 (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00301ab8 (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x2 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00301b0c (GhidraScript)  
+INFO  DumpAll.java> b 0x00301aee (GhidraScript)  
+INFO  DumpAll.java> cmp r7,#0x0 (GhidraScript)  
+INFO  DumpAll.java> bge 0x00301ab4 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x19 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r6,#0x1] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> add sp,#0x1c (GhidraScript)  
+INFO  DumpAll.java> pop.w {r4,r5,r6,r7,r8,r9,r10,r11,pc} (GhidraScript)  
+INFO  DumpAll.java> mov r8,r7 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301b14 (GhidraScript)  
+INFO  DumpAll.java> cmp r7,#0x0 (GhidraScript)  
+INFO  DumpAll.java> ble 0x00301ad4 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r4,#0x1c] (GhidraScript)  
+INFO  DumpAll.java> add r0,r7 (GhidraScript)  
+INFO  DumpAll.java> adds r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x00301acc (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x19 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r6,#0x1] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301aae (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r4,#0x1c] (GhidraScript)  
+INFO  DumpAll.java> add.w r8,r0,r7 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301aec (GhidraScript)  
+INFO  DumpAll.java> rsbs r1,r7 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r4,#0x1c] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,r1 (GhidraScript)  
+INFO  DumpAll.java> bcs 0x00301ae4 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x19 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r6,#0x1] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301aae (GhidraScript)  
+INFO  DumpAll.java> rsbs r1,r7 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r4,#0x1c] (GhidraScript)  
+INFO  DumpAll.java> sub.w r8,r0,r1 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301b14 (GhidraScript)  
+INFO  DumpAll.java> cmp r7,#0x0 (GhidraScript)  
+INFO  DumpAll.java> bgt 0x00301afa (GhidraScript)  
+INFO  DumpAll.java> rsbs r1,r7 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r4,#0x8] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,r1 (GhidraScript)  
+INFO  DumpAll.java> bcs 0x00301b02 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x19 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r6,#0x1] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301aae (GhidraScript)  
+INFO  DumpAll.java> rsbs r1,r7 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r4,#0x8] (GhidraScript)  
+INFO  DumpAll.java> sub.w r8,r0,r1 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301b14 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x19 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r6,#0x1] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301aae (GhidraScript)  
+INFO  DumpAll.java> nop (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r4,#0x8] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,r8 (GhidraScript)  
+INFO  DumpAll.java> bcs 0x00301b24 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x6 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r6,#0x1] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301aae (GhidraScript)  
+INFO  DumpAll.java> ldrh r0,[r6,#0x10] (GhidraScript)  
+INFO  DumpAll.java> lsls r0,r0,#0x9 (GhidraScript)  
+INFO  DumpAll.java> udiv r9,r8,r0 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r4,#0x4] (GhidraScript)  
+INFO  DumpAll.java> str r0,[r4,#0x14] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r4,#0x24] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00301bf6 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r4,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00301bc6 (GhidraScript)  
+INFO  DumpAll.java> cmp.w r9,#0x0 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00301bc6 (GhidraScript)  
+INFO  DumpAll.java> ldr r5,[r4,#0x24] (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r5,#0xd] (GhidraScript)  
+INFO  DumpAll.java> b 0x00301bb4 (GhidraScript)  
+INFO  DumpAll.java> ldrb r1,[r5,#0xd] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r5,#0x0] (GhidraScript)  
+INFO  DumpAll.java> ldr.w r0,[r0,r1,lsl #0x2] (GhidraScript)  
+INFO  DumpAll.java> and r0,r0,#0x80000000 (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x00301b94 (GhidraScript)  
+INFO  DumpAll.java> ldrb r1,[r5,#0xd] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r5,#0x0] (GhidraScript)  
+INFO  DumpAll.java> ldr.w r0,[r0,r1,lsl #0x2] (GhidraScript)  
+INFO  DumpAll.java> bic r10,r0,#0x80000000 (GhidraScript)  
+INFO  DumpAll.java> cmp r9,r10 (GhidraScript)  
+INFO  DumpAll.java> bls 0x00301b80 (GhidraScript)  
+INFO  DumpAll.java> sub.w r9,r9,r10 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r5,#0xd] (GhidraScript)  
+INFO  DumpAll.java> subs r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[r5,#0x0] (GhidraScript)  
+INFO  DumpAll.java> ldr.w r0,[r1,r0,lsl #0x2] (GhidraScript)  
+INFO  DumpAll.java> add r0,r10 (GhidraScript)  
+INFO  DumpAll.java> str r0,[r4,#0x14] (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r5,#0xd] (GhidraScript)  
+INFO  DumpAll.java> adds r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r5,#0xd] (GhidraScript)  
+INFO  DumpAll.java> b 0x00301bb4 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r5,#0xd] (GhidraScript)  
+INFO  DumpAll.java> subs r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[r5,#0x0] (GhidraScript)  
+INFO  DumpAll.java> ldr.w r0,[r1,r0,lsl #0x2] (GhidraScript)  
+INFO  DumpAll.java> add r0,r9 (GhidraScript)  
+INFO  DumpAll.java> str r0,[r4,#0x14] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0x4] (GhidraScript)  
+INFO  DumpAll.java> b 0x00301bc4 (GhidraScript)  
+INFO  DumpAll.java> sub.w r9,r9,#0x1 (GhidraScript)  
+INFO  DumpAll.java> ldrb r1,[r5,#0xd] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r5,#0x0] (GhidraScript)  
+INFO  DumpAll.java> ldr.w r0,[r0,r1,lsl #0x2] (GhidraScript)  
+INFO  DumpAll.java> str r0,[r4,#0x14] (GhidraScript)  
+INFO  DumpAll.java> cmp.w r9,#0x0 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00301bae (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0x4] (GhidraScript)  
+INFO  DumpAll.java> b 0x00301bc4 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r5,#0xd] (GhidraScript)  
+INFO  DumpAll.java> adds r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r5,#0xd] (GhidraScript)  
+INFO  DumpAll.java> ldrb r1,[r5,#0xd] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r5,#0x0] (GhidraScript)  
+INFO  DumpAll.java> ldr.w r0,[r0,r1,lsl #0x2] (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x00301bc4 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r5,#0xd] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x80 (GhidraScript)  
+INFO  DumpAll.java> blt 0x00301b48 (GhidraScript)  
+INFO  DumpAll.java> nop (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r4,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x2 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00301bf6 (GhidraScript)  
+INFO  DumpAll.java> ldr.w r11,[r4,#0x24] (GhidraScript)  
+INFO  DumpAll.java> mov r1,r4 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0xc] (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302f2e (GhidraScript)  
+INFO  DumpAll.java> ldr.w r0,[r11,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x00301bf0 (GhidraScript)  
+INFO  DumpAll.java> ldrh r0,[r6,#0x10] (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r8,r0, lsl #0x9 (GhidraScript)  
+INFO  DumpAll.java> subs r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> ldrh r1,[r6,#0x10] (GhidraScript)  
+INFO  DumpAll.java> lsls r1,r1,#0x9 (GhidraScript)  
+INFO  DumpAll.java> udiv r9,r0,r1 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301bf6 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> str.w r0,[r11,#0x4] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x4] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> ble 0x00301c16 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0xff (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r5,#0xd] (GhidraScript)  
+INFO  DumpAll.java> ldrh r0,[r6,#0x10] (GhidraScript)  
+INFO  DumpAll.java> lsls r0,r0,#0x9 (GhidraScript)  
+INFO  DumpAll.java> udiv r1,r8,r0 (GhidraScript)  
+INFO  DumpAll.java> mls r0,r0,r1,r8 (GhidraScript)  
+INFO  DumpAll.java> str r0,[r4,#0x18] (GhidraScript)  
+INFO  DumpAll.java> str.w r8,[r4,#0x1c] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301aae (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r4,#0x14] (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0x8] (GhidraScript)  
+INFO  DumpAll.java> b 0x00301c3e (GhidraScript)  
+INFO  DumpAll.java> mov r1,r4 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0xc] (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302178 (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0x8] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x8] (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x00301c34 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x8] (GhidraScript)  
+INFO  DumpAll.java> str r0,[r4,#0x14] (GhidraScript)  
+INFO  DumpAll.java> sub.w r9,r9,#0x1 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301c3e (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r6,#0x1] (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x00301c3a (GhidraScript)  
+INFO  DumpAll.java> b 0x00301c44 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301aae (GhidraScript)  
+INFO  DumpAll.java> cmp.w r9,#0x0 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00301c1c (GhidraScript)  
+INFO  DumpAll.java> nop (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r4,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00301c56 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r4,#0x24] (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x00301c56 (GhidraScript)  
+INFO  DumpAll.java> ldr r5,[r4,#0x24] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0xff (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r5,#0xd] (GhidraScript)  
+INFO  DumpAll.java> ldrh r0,[r6,#0x10] (GhidraScript)  
+INFO  DumpAll.java> lsls r0,r0,#0x9 (GhidraScript)  
+INFO  DumpAll.java> udiv r1,r8,r0 (GhidraScript)  
+INFO  DumpAll.java> mls r0,r0,r1,r8 (GhidraScript)  
+INFO  DumpAll.java> str r0,[r4,#0x18] (GhidraScript)  
+INFO  DumpAll.java> str.w r8,[r4,#0x1c] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301aae (GhidraScript)  
+INFO  DumpAll.java> 
+undefined4 FUN_00301a80(int param_1,uint param_2,int param_3,char *param_4)
+
+{
+  bool bVar1;
+  undefined4 uVar2;
+  int iVar3;
+  int *unaff_r5;
+  int iVar4;
+  uint uVar5;
+  uint uVar6;
+  int *piVar7;
+  
+  bVar1 = false;
+  iVar4 = *(int *)(param_1 + 8);
+  *(undefined1 *)(iVar4 + 1) = 0;
+  if (param_3 == 0) {
+    if ((int)param_2 < 0) {
+      *(undefined1 *)(iVar4 + 1) = 0x19;
+      return 0;
+    }
+  }
+  else if (param_3 == 1) {
+    if ((int)param_2 < 1) {
+      if (*(uint *)(param_4 + 0x1c) < -param_2) {
+        *(undefined1 *)(iVar4 + 1) = 0x19;
+        return 0;
+      }
+      iVar3 = *(int *)(param_4 + 0x1c);
+    }
+    else {
+      if (*(int *)(param_4 + 0x1c) + param_2 == -1) {
+        *(undefined1 *)(iVar4 + 1) = 0x19;
+        return 0;
+      }
+      iVar3 = *(int *)(param_4 + 0x1c);
+    }
+    param_2 = iVar3 + param_2;
+  }
+  else {
+    if (param_3 != 2) {
+      *(undefined1 *)(iVar4 + 1) = 0x19;
+      return 0;
+    }
+    if ((0 < (int)param_2) || (*(uint *)(param_4 + 8) < -param_2)) {
+      *(undefined1 *)(iVar4 + 1) = 0x19;
+      return 0;
+    }
+    param_2 = *(int *)(param_4 + 8) + param_2;
+  }
+  if (*(uint *)(param_4 + 8) < param_2) {
+    *(undefined1 *)(iVar4 + 1) = 6;
+    uVar2 = 0;
+  }
+  else {
+    uVar5 = (uint)((ulonglong)param_2 / ((ulonglong)*(ushort *)(iVar4 + 0x10) << 9));
+    *(undefined4 *)(param_4 + 0x14) = *(undefined4 *)(param_4 + 4);
+    if (*(int *)(param_4 + 0x24) != 0) {
+      if ((*param_4 == '\x01') && (uVar5 != 0)) {
+        unaff_r5 = *(int **)(param_4 + 0x24);
+        *(undefined1 *)((int)unaff_r5 + 0xd) = 1;
+        while( true ) {
+          while( true ) {
+            if ((*(int *)(*unaff_r5 + (uint)*(byte *)((int)unaff_r5 + 0xd) * 4) == 0) ||
+               (0x7f < *(byte *)((int)unaff_r5 + 0xd))) goto LAB_00301bc6;
+            if ((*(uint *)(*unaff_r5 + (uint)*(byte *)((int)unaff_r5 + 0xd) * 4) & 0x80000000) == 0)
+            break;
+            uVar6 = *(uint *)(*unaff_r5 + (uint)*(byte *)((int)unaff_r5 + 0xd) * 4) & 0x7fffffff;
+            if (uVar5 <= uVar6) {
+              *(uint *)(param_4 + 0x14) =
+                   *(int *)(*unaff_r5 + (*(byte *)((int)unaff_r5 + 0xd) - 1) * 4) + uVar5;
+              bVar1 = true;
+              goto LAB_00301bc6;
+            }
+            uVar5 = uVar5 - uVar6;
+            *(uint *)(param_4 + 0x14) =
+                 *(int *)(*unaff_r5 + (*(byte *)((int)unaff_r5 + 0xd) - 1) * 4) + uVar6;
+            *(char *)((int)unaff_r5 + 0xd) = *(char *)((int)unaff_r5 + 0xd) + '\x01';
+          }
+          uVar5 = uVar5 - 1;
+          *(undefined4 *)(param_4 + 0x14) =
+               *(undefined4 *)(*unaff_r5 + (uint)*(byte *)((int)unaff_r5 + 0xd) * 4);
+          if (uVar5 == 0) break;
+          *(char *)((int)unaff_r5 + 0xd) = *(char *)((int)unaff_r5 + 0xd) + '\x01';
+        }
+        bVar1 = true;
+      }
+LAB_00301bc6:
+      if (*param_4 == '\x02') {
+        piVar7 = *(int **)(param_4 + 0x24);
+        thunk_EXT_FUN_118001b8(param_1,param_4);
+        if (*piVar7 == 0) {
+          uVar5 = (uint)((ulonglong)((param_2 + (uint)*(ushort *)(iVar4 + 0x10) * 0x200) - 1) /
+                        ((ulonglong)*(ushort *)(iVar4 + 0x10) << 9));
+        }
+        else {
+          piVar7[1] = 1;
+        }
+      }
+    }
+    if (bVar1) {
+      *(undefined1 *)((int)unaff_r5 + 0xd) = 0xff;
+      uVar5 = (uint)*(ushort *)(iVar4 + 0x10) * 0x200;
+      *(uint *)(param_4 + 0x18) = param_2 - uVar5 * (param_2 / uVar5);
+      *(uint *)(param_4 + 0x1c) = param_2;
+      uVar2 = 1;
+    }
+    else {
+      for (; uVar5 != 0; uVar5 = uVar5 - 1) {
+        iVar3 = FUN_00302178(param_1,param_4);
+        if (iVar3 == 0) {
+          if (*(char *)(iVar4 + 1) != '\0') {
+            return 0;
+          }
+          break;
+        }
+        *(int *)(param_4 + 0x14) = iVar3;
+      }
+      if ((*param_4 == '\x01') && (*(int *)(param_4 + 0x24) != 0)) {
+        *(undefined1 *)(*(int *)(param_4 + 0x24) + 0xd) = 0xff;
+      }
+      uVar5 = (uint)*(ushort *)(iVar4 + 0x10) * 0x200;
+      *(uint *)(param_4 + 0x18) = param_2 - uVar5 * (param_2 / uVar5);
+      *(uint *)(param_4 + 0x1c) = param_2;
+      uVar2 = 1;
+    }
+  }
+  return uVar2;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_00301c6c @ 00301c6c === (GhidraScript)  
+INFO  DumpAll.java> push {r1,r2,r3,r4,r5,r6,r7,r8,r9,r10,r11,lr} (GhidraScript)  
+INFO  DumpAll.java> mov r9,r0 (GhidraScript)  
+INFO  DumpAll.java> mov r5,r1 (GhidraScript)  
+INFO  DumpAll.java> mov r10,r2 (GhidraScript)  
+INFO  DumpAll.java> mov.w r8,#0x0 (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x1 (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0x8 (GhidraScript)  
+INFO  DumpAll.java> movs r1,#0x20 (GhidraScript)  
+INFO  DumpAll.java> mov r0,sp (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302062 (GhidraScript)  
+INFO  DumpAll.java> cbnz r5,0x00301c96 (GhidraScript)  
+INFO  DumpAll.java> mov r2,r10 (GhidraScript)  
+INFO  DumpAll.java> mov r1,r5 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r9 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00301904 (GhidraScript)  
+INFO  DumpAll.java> mov r8,r0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301d10 (GhidraScript)  
+INFO  DumpAll.java> ldrh r0,[r5,#0x0] (GhidraScript)  
+INFO  DumpAll.java> movw r1,#0xfeff (GhidraScript)  
+INFO  DumpAll.java> cmp r0,r1 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00301cee (GhidraScript)  
+INFO  DumpAll.java> mov r0,r9 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302360 (GhidraScript)  
+INFO  DumpAll.java> mov r6,r0 (GhidraScript)  
+INFO  DumpAll.java> cbnz r6,0x00301cb0 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> pop.w {r1,r2,r3,r4,r5,r6,r7,r8,r9,r10,r11,pc} (GhidraScript)  
+INFO  DumpAll.java> movs r4,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301cd6 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r5,r4] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x61 (GhidraScript)  
+INFO  DumpAll.java> ble 0x00301ccc (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r5,r4] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x7a (GhidraScript)  
+INFO  DumpAll.java> bge 0x00301ccc (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r5,r4] (GhidraScript)  
+INFO  DumpAll.java> subs r0,#0x20 (GhidraScript)  
+INFO  DumpAll.java> uxtb r0,r0 (GhidraScript)  
+INFO  DumpAll.java> strb.w r0,[sp,r4] (GhidraScript)  
+INFO  DumpAll.java> b 0x00301cd2 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r5,r4] (GhidraScript)  
+INFO  DumpAll.java> strb.w r0,[sp,r4] (GhidraScript)  
+INFO  DumpAll.java> adds r0,r4,#0x1 (GhidraScript)  
+INFO  DumpAll.java> uxtb r4,r0 (GhidraScript)  
+INFO  DumpAll.java> cmp r4,#0x8 (GhidraScript)  
+INFO  DumpAll.java> bge 0x00301ce0 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r5,r4] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00301cb4 (GhidraScript)  
+INFO  DumpAll.java> mov r2,r10 (GhidraScript)  
+INFO  DumpAll.java> mov r1,sp (GhidraScript)  
+INFO  DumpAll.java> mov r0,r6 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302f42 (GhidraScript)  
+INFO  DumpAll.java> mov r8,r0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301d10 (GhidraScript)  
+INFO  DumpAll.java> mov r2,r10 (GhidraScript)  
+INFO  DumpAll.java> mov r1,r5 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r9 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00301904 (GhidraScript)  
+INFO  DumpAll.java> mov r8,r0 (GhidraScript)  
+INFO  DumpAll.java> cmp.w r8,#0x0 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00301d10 (GhidraScript)  
+INFO  DumpAll.java> adds r1,r5,#0x2 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r9 (GhidraScript)  
+INFO  DumpAll.java> bl 0x003025b8 (GhidraScript)  
+INFO  DumpAll.java> mov r7,r0 (GhidraScript)  
+INFO  DumpAll.java> cbnz r7,0x00301d10 (GhidraScript)  
+INFO  DumpAll.java> mov.w r8,#0x0 (GhidraScript)  
+INFO  DumpAll.java> bic r0,r8,#0xff000000 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301cac (GhidraScript)  
+INFO  DumpAll.java> 
+undefined8 FUN_00301c6c(undefined4 param_1,short *param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  uint uVar1;
+  int iVar2;
+  short *local_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  
+  local_30 = param_2;
+  uStack_2c = param_3;
+  uStack_28 = param_4;
+  FUN_00302062(&local_30,0x20,8,1);
+  if (param_2 == (short *)0x0) {
+    uVar1 = FUN_00301904(param_1,0,param_3);
+  }
+  else if (*param_2 == -0x101) {
+    uVar1 = FUN_00301904(param_1,param_2,param_3);
+    if ((uVar1 != 0) && (iVar2 = FUN_003025b8(param_1,param_2 + 1), iVar2 == 0)) {
+      uVar1 = 0;
+    }
+  }
+  else {
+    iVar2 = FUN_00302360(param_1);
+    if (iVar2 == 0) {
+      uVar1 = 0;
+      goto LAB_00301cac;
+    }
+    for (uVar1 = 0; (uVar1 < 8 && (*(char *)((int)param_2 + uVar1) != '\0'));
+        uVar1 = uVar1 + 1 & 0xff) {
+      if ((*(byte *)((int)param_2 + uVar1) < 0x62) || (0x79 < *(byte *)((int)param_2 + uVar1))) {
+        *(undefined1 *)((int)&local_30 + uVar1) = *(undefined1 *)((int)param_2 + uVar1);
+      }
+      else {
+        *(char *)((int)&local_30 + uVar1) = *(char *)((int)param_2 + uVar1) + -0x20;
+      }
+    }
+    uVar1 = thunk_EXT_FUN_11840000(iVar2,&local_30,param_3);
+  }
+  uVar1 = uVar1 & 0xffffff;
+LAB_00301cac:
+  return CONCAT44(local_30,uVar1);
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_00301d18 @ 00301d18 === (GhidraScript)  
+INFO  DumpAll.java> push {r0,r1,r2,r3,r4,r5,r6,r7,r8,r9,r10,r11,lr} (GhidraScript)  
+INFO  DumpAll.java> sub sp,#0x14 (GhidraScript)  
+INFO  DumpAll.java> mov r5,r2 (GhidraScript)  
+INFO  DumpAll.java> mov r8,r3 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x14] (GhidraScript)  
+INFO  DumpAll.java> ldr r4,[r0,#0x8] (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[0x00301ef0] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x18] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,r1 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00301d34 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[0x00301ef4] (GhidraScript)  
+INFO  DumpAll.java> str r0,[r1,#0x0] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r5,#0x1c] (GhidraScript)  
+INFO  DumpAll.java> lsrs r0,r0,#0x9 (GhidraScript)  
+INFO  DumpAll.java> ldrh r1,[r4,#0x10] (GhidraScript)  
+INFO  DumpAll.java> udiv r2,r0,r1 (GhidraScript)  
+INFO  DumpAll.java> mls r1,r1,r2,r0 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r5,#0x14] (GhidraScript)  
+INFO  DumpAll.java> subs r0,r0,#0x2 (GhidraScript)  
+INFO  DumpAll.java> ldrh r2,[r4,#0x10] (GhidraScript)  
+INFO  DumpAll.java> mla r0,r0,r2,r1 (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0x10] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x10] (GhidraScript)  
+INFO  DumpAll.java> add r0,r8 (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[r4,#0x24] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,r1 (GhidraScript)  
+INFO  DumpAll.java> bls 0x00301d60 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> add sp,#0x24 (GhidraScript)  
+INFO  DumpAll.java> pop.w {r4,r5,r6,r7,r8,r9,r10,r11,pc} (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[r4,#0x1c] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x10] (GhidraScript)  
+INFO  DumpAll.java> add r0,r1 (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[r4,#0x4] (GhidraScript)  
+INFO  DumpAll.java> adds r6,r0,r1 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x00301ef8] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r0,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cmp r6,r0 (GhidraScript)  
+INFO  DumpAll.java> bcc 0x00301d78 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x00301efc] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r0,#0x0] (GhidraScript)  
+INFO  DumpAll.java> add r6,r0 (GhidraScript)  
+INFO  DumpAll.java> movs r7,#0x0 (GhidraScript)  
+INFO  DumpAll.java> str.w r8,[sp,#0xc] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r5,#0x1c] (GhidraScript)  
+INFO  DumpAll.java> lsrs r0,r0,#0x9 (GhidraScript)  
+INFO  DumpAll.java> ldrh r1,[r4,#0x10] (GhidraScript)  
+INFO  DumpAll.java> udiv r2,r0,r1 (GhidraScript)  
+INFO  DumpAll.java> mls r11,r1,r2,r0 (GhidraScript)  
+INFO  DumpAll.java> cmp.w r11,#0x0 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00301dd0 (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r11,r8 (GhidraScript)  
+INFO  DumpAll.java> ldrh r1,[r4,#0x10] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,r1 (GhidraScript)  
+INFO  DumpAll.java> bls 0x00301daa (GhidraScript)  
+INFO  DumpAll.java> ldrh r0,[r4,#0x10] (GhidraScript)  
+INFO  DumpAll.java> sub.w r7,r0,r11 (GhidraScript)  
+INFO  DumpAll.java> sub.w r0,r8,r7 (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0xc] (GhidraScript)  
+INFO  DumpAll.java> b 0x00301db0 (GhidraScript)  
+INFO  DumpAll.java> mov r7,r8 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0xc] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x14] (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x0 (GhidraScript)  
+INFO  DumpAll.java> mov r2,r7 (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0x0] (GhidraScript)  
+INFO  DumpAll.java> mov r0,r6 (GhidraScript)  
+INFO  DumpAll.java> ldr.w r12,[0x00301f00] (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[sp,#0x18] (GhidraScript)  
+INFO  DumpAll.java> ldr.w r12,[r12,#0x0] (GhidraScript)  
+INFO  DumpAll.java> blx r12 (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x00301dd0 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x2 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r4,#0x1] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301d5a (GhidraScript)  
+INFO  DumpAll.java> ldrh r1,[r4,#0x10] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0xc] (GhidraScript)  
+INFO  DumpAll.java> udiv r9,r0,r1 (GhidraScript)  
+INFO  DumpAll.java> cmp.w r9,#0x0 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00301e64 (GhidraScript)  
+INFO  DumpAll.java> cbz r7,0x00301df2 (GhidraScript)  
+INFO  DumpAll.java> mov r1,r5 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x14] (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302178 (GhidraScript)  
+INFO  DumpAll.java> str r0,[r5,#0x14] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r5,#0x14] (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x00301df2 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301d5a (GhidraScript)  
+INFO  DumpAll.java> mov.w r10,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301e60 (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[r4,#0x1c] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r5,#0x14] (GhidraScript)  
+INFO  DumpAll.java> subs r0,r0,#0x2 (GhidraScript)  
+INFO  DumpAll.java> ldrh r2,[r4,#0x10] (GhidraScript)  
+INFO  DumpAll.java> mla r0,r0,r2,r1 (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[r4,#0x4] (GhidraScript)  
+INFO  DumpAll.java> adds r6,r0,r1 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x00301ef8] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r0,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cmp r6,r0 (GhidraScript)  
+INFO  DumpAll.java> bcc 0x00301e16 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x00301efc] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r0,#0x0] (GhidraScript)  
+INFO  DumpAll.java> add r6,r0 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x14] (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0x0] (GhidraScript)  
+INFO  DumpAll.java> ldrh r2,[r4,#0x10] (GhidraScript)  
+INFO  DumpAll.java> mla r0,r10,r2,r7 (GhidraScript)  
+INFO  DumpAll.java> ldr r3,[sp,#0x18] (GhidraScript)  
+INFO  DumpAll.java> add.w r1,r3,r0, lsl #0x9 (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x0 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r6 (GhidraScript)  
+INFO  DumpAll.java> ldr.w r12,[0x00301f00] (GhidraScript)  
+INFO  DumpAll.java> ldr.w r12,[r12,#0x0] (GhidraScript)  
+INFO  DumpAll.java> blx r12 (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0x8] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x8] (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x00301e42 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x2 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r4,#0x1] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301d5a (GhidraScript)  
+INFO  DumpAll.java> sub.w r0,r9,#0x1 (GhidraScript)  
+INFO  DumpAll.java> cmp r0,r10 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00301e5c (GhidraScript)  
+INFO  DumpAll.java> mov r1,r5 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x14] (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302178 (GhidraScript)  
+INFO  DumpAll.java> str r0,[r5,#0x14] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r5,#0x14] (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x00301e5c (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301d5a (GhidraScript)  
+INFO  DumpAll.java> add.w r10,r10,#0x1 (GhidraScript)  
+INFO  DumpAll.java> cmp r10,r9 (GhidraScript)  
+INFO  DumpAll.java> bcc 0x00301df8 (GhidraScript)  
+INFO  DumpAll.java> ldrh r1,[r4,#0x10] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0xc] (GhidraScript)  
+INFO  DumpAll.java> udiv r2,r0,r1 (GhidraScript)  
+INFO  DumpAll.java> mls r0,r1,r2,r0 (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0xc] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0xc] (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x00301e7a (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301d5a (GhidraScript)  
+INFO  DumpAll.java> cmp.w r9,#0x0 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00301e82 (GhidraScript)  
+INFO  DumpAll.java> cbz r7,0x00301e8c (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r11,r7 (GhidraScript)  
+INFO  DumpAll.java> ldrh r1,[r4,#0x10] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,r1 (GhidraScript)  
+INFO  DumpAll.java> bcc 0x00301e9e (GhidraScript)  
+INFO  DumpAll.java> mov r1,r5 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x14] (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302178 (GhidraScript)  
+INFO  DumpAll.java> str r0,[r5,#0x14] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r5,#0x14] (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x00301e9e (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301d5a (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[r4,#0x1c] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r5,#0x14] (GhidraScript)  
+INFO  DumpAll.java> subs r0,r0,#0x2 (GhidraScript)  
+INFO  DumpAll.java> ldrh r2,[r4,#0x10] (GhidraScript)  
+INFO  DumpAll.java> mla r0,r0,r2,r1 (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[r4,#0x4] (GhidraScript)  
+INFO  DumpAll.java> adds r6,r0,r1 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x00301ef8] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r0,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cmp r6,r0 (GhidraScript)  
+INFO  DumpAll.java> bcc 0x00301ebc (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x00301efc] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r0,#0x0] (GhidraScript)  
+INFO  DumpAll.java> add r6,r0 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x14] (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0x0] (GhidraScript)  
+INFO  DumpAll.java> ldrh r0,[r4,#0x10] (GhidraScript)  
+INFO  DumpAll.java> mla r0,r9,r0,r7 (GhidraScript)  
+INFO  DumpAll.java> ldr r2,[sp,#0x18] (GhidraScript)  
+INFO  DumpAll.java> add.w r1,r2,r0, lsl #0x9 (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x0 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r6 (GhidraScript)  
+INFO  DumpAll.java> ldr.w r12,[0x00301f00] (GhidraScript)  
+INFO  DumpAll.java> ldr r2,[sp,#0xc] (GhidraScript)  
+INFO  DumpAll.java> ldr.w r12,[r12,#0x0] (GhidraScript)  
+INFO  DumpAll.java> blx r12 (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0x8] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x8] (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x00301eea (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x2 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r4,#0x1] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301d5a (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> b 0x00301d5a (GhidraScript)  
+INFO  DumpAll.java> 
+undefined4 FUN_00301d18(int param_1,int param_2,int param_3,uint param_4)
+
+{
+  uint uVar1;
+  int iVar2;
+  undefined4 uVar3;
+  uint uVar4;
+  int iVar5;
+  int iVar6;
+  uint uVar7;
+  uint uVar8;
+  uint local_3c;
+  
+  iVar6 = *(int *)(param_1 + 8);
+  if (param_2 == DAT_00301ef0) {
+    *(undefined4 *)PTR_DAT_00301ef4 = 0;
+  }
+  uVar1 = *(uint *)(param_3 + 0x1c) >> 9;
+  iVar2 = (*(int *)(param_3 + 0x14) + -2) * (uint)*(ushort *)(iVar6 + 0x10) +
+          (uVar1 - (uint)*(ushort *)(iVar6 + 0x10) * (uVar1 / *(ushort *)(iVar6 + 0x10)));
+  if (*(uint *)(iVar6 + 0x24) < iVar2 + param_4) {
+    uVar3 = 0;
+  }
+  else {
+    uVar1 = iVar2 + *(int *)(iVar6 + 0x1c) + *(int *)(iVar6 + 4);
+    if (*(uint *)PTR_DAT_00301ef8 <= uVar1) {
+      uVar1 = uVar1 + *(int *)PTR_DAT_00301efc;
+    }
+    uVar4 = *(uint *)(param_3 + 0x1c) >> 9;
+    iVar2 = uVar4 - (uint)*(ushort *)(iVar6 + 0x10) * (uVar4 / *(ushort *)(iVar6 + 0x10));
+    uVar4 = 0;
+    local_3c = param_4;
+    if (iVar2 != 0) {
+      if ((uint)*(ushort *)(iVar6 + 0x10) < iVar2 + param_4) {
+        uVar4 = (uint)*(ushort *)(iVar6 + 0x10) - iVar2;
+        local_3c = param_4 - uVar4;
+        param_4 = uVar4;
+      }
+      else {
+        local_3c = 0;
+      }
+      iVar5 = (**(code **)PTR_DAT_00301f00)(uVar1,param_2,param_4,0,param_1);
+      uVar4 = param_4;
+      if (iVar5 != 0) {
+        *(undefined1 *)(iVar6 + 1) = 2;
+        return 0;
+      }
+    }
+    uVar1 = local_3c / *(ushort *)(iVar6 + 0x10);
+    if (uVar1 != 0) {
+      if (uVar4 != 0) {
+        uVar3 = FUN_00302178(param_1,param_3);
+        *(undefined4 *)(param_3 + 0x14) = uVar3;
+        if (*(int *)(param_3 + 0x14) == 0) {
+          return 0;
+        }
+      }
+      for (uVar8 = 0; uVar8 < uVar1; uVar8 = uVar8 + 1) {
+        uVar7 = (*(int *)(param_3 + 0x14) + -2) * (uint)*(ushort *)(iVar6 + 0x10) +
+                *(int *)(iVar6 + 0x1c) + *(int *)(iVar6 + 4);
+        if (*(uint *)PTR_DAT_00301ef8 <= uVar7) {
+          uVar7 = uVar7 + *(int *)PTR_DAT_00301efc;
+        }
+        iVar5 = (**(code **)PTR_DAT_00301f00)
+                          (uVar7,param_2 + (uVar8 * *(ushort *)(iVar6 + 0x10) + uVar4) * 0x200,
+                           (uint)*(ushort *)(iVar6 + 0x10),0,param_1);
+        if (iVar5 != 0) {
+          *(undefined1 *)(iVar6 + 1) = 2;
+          return 0;
+        }
+        if (uVar1 - 1 != uVar8) {
+          uVar3 = FUN_00302178(param_1,param_3);
+          *(undefined4 *)(param_3 + 0x14) = uVar3;
+          if (*(int *)(param_3 + 0x14) == 0) {
+            return 0;
+          }
+        }
+      }
+    }
+    iVar5 = local_3c - (uint)*(ushort *)(iVar6 + 0x10) * (local_3c / *(ushort *)(iVar6 + 0x10));
+    if (iVar5 == 0) {
+      uVar3 = 1;
+    }
+    else {
+      if (((uVar1 != 0) && (uVar4 == 0)) || ((uint)*(ushort *)(iVar6 + 0x10) <= iVar2 + uVar4)) {
+        uVar3 = FUN_00302178(param_1,param_3);
+        *(undefined4 *)(param_3 + 0x14) = uVar3;
+        if (*(int *)(param_3 + 0x14) == 0) {
+          return 0;
+        }
+      }
+      uVar8 = (*(int *)(param_3 + 0x14) + -2) * (uint)*(ushort *)(iVar6 + 0x10) +
+              *(int *)(iVar6 + 0x1c) + *(int *)(iVar6 + 4);
+      if (*(uint *)PTR_DAT_00301ef8 <= uVar8) {
+        uVar8 = uVar8 + *(int *)PTR_DAT_00301efc;
+      }
+      iVar2 = (**(code **)PTR_DAT_00301f00)
+                        (uVar8,param_2 + (uVar1 * *(ushort *)(iVar6 + 0x10) + uVar4) * 0x200,iVar5,0
+                         ,param_1);
+      if (iVar2 == 0) {
+        uVar3 = 1;
+      }
+      else {
+        *(undefined1 *)(iVar6 + 1) = 2;
+        uVar3 = 0;
+      }
+    }
+  }
+  return uVar3;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_0030204c @ 0030204c === (GhidraScript)  
+INFO  DumpAll.java> svc 0xf (GhidraScript)  
+INFO  DumpAll.java> svc 0xb (GhidraScript)  
+INFO  DumpAll.java> svc 0x41 (GhidraScript)  
+INFO  DumpAll.java> svc 0x11 (GhidraScript)  
+INFO  DumpAll.java> svc 0x6 (GhidraScript)  
+INFO  DumpAll.java> svc 0x2 (GhidraScript)  
+INFO  DumpAll.java> svc 0x41 (GhidraScript)  
+INFO  DumpAll.java> svc 0x40 (GhidraScript)  
+INFO  DumpAll.java> svc 0x40 (GhidraScript)  
+INFO  DumpAll.java> svc 0x42 (GhidraScript)  
+INFO  DumpAll.java> svc 0x40 (GhidraScript)  
+INFO  DumpAll.java> 
+void FUN_0030204c(int param_1,undefined4 *param_2)
+
+{
+  software_interrupt(0xf);
+  software_interrupt(0xb);
+  software_interrupt(0x41);
+  software_interrupt(0x11);
+  software_interrupt(6);
+  software_interrupt(2);
+  software_interrupt(0x41);
+  software_interrupt(0x40);
+  software_interrupt(0x40);
+  software_interrupt(0x42);
+  software_interrupt(0x40);
+  software_interrupt(0x10);
+  software_interrupt(7);
+  software_interrupt(9);
+  software_interrupt(10);
+  software_interrupt(8);
+  software_interrupt(1);
+  software_interrupt(0x41);
+  software_interrupt(0x43);
+  software_interrupt(0x45);
+  software_interrupt(0);
+  *(undefined4 *)(param_1 + 0x7c) = *param_2;
+  *(undefined4 *)(param_1 + 0x80) = param_2[1];
+  *(undefined4 *)(param_1 + (uint)*(byte *)(param_1 + 0x78) * 8 + 0x34) = param_2[2];
+  return;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_00302062 @ 00302062 === (GhidraScript)  
+INFO  DumpAll.java> svc 0x10 (GhidraScript)  
+INFO  DumpAll.java> svc 0x7 (GhidraScript)  
+INFO  DumpAll.java> svc 0x9 (GhidraScript)  
+INFO  DumpAll.java> svc 0xa (GhidraScript)  
+INFO  DumpAll.java> svc 0x8 (GhidraScript)  
+INFO  DumpAll.java> svc 0x1 (GhidraScript)  
+INFO  DumpAll.java> svc 0x41 (GhidraScript)  
+INFO  DumpAll.java> svc 0x43 (GhidraScript)  
+INFO  DumpAll.java> svc 0x45 (GhidraScript)  
+INFO  DumpAll.java> svc 0x0 (GhidraScript)  
+INFO  DumpAll.java> 
+void FUN_00302062(int param_1,undefined4 *param_2)
+
+{
+  software_interrupt(0x10);
+  software_interrupt(7);
+  software_interrupt(9);
+  software_interrupt(10);
+  software_interrupt(8);
+  software_interrupt(1);
+  software_interrupt(0x41);
+  software_interrupt(0x43);
+  software_interrupt(0x45);
+  software_interrupt(0);
+  *(undefined4 *)(param_1 + 0x7c) = *param_2;
+  *(undefined4 *)(param_1 + 0x80) = param_2[1];
+  *(undefined4 *)(param_1 + (uint)*(byte *)(param_1 + 0x78) * 8 + 0x34) = param_2[2];
+  return;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_00302076 @ 00302076 === (GhidraScript)  
+INFO  DumpAll.java> push {r4,lr} (GhidraScript)  
+INFO  DumpAll.java> ldr r2,[r1,#0x0] (GhidraScript)  
+INFO  DumpAll.java> str r2,[r0,#0x7c] (GhidraScript)  
+INFO  DumpAll.java> ldr r2,[r1,#0x4] (GhidraScript)  
+INFO  DumpAll.java> str.w r2,[r0,#0x80] (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r4,[r0,#0x78] (GhidraScript)  
+INFO  DumpAll.java> add.w r2,r0,#0x30 (GhidraScript)  
+INFO  DumpAll.java> add.w r2,r2,r4, lsl #0x3 (GhidraScript)  
+INFO  DumpAll.java> ldr r3,[r1,#0x8] (GhidraScript)  
+INFO  DumpAll.java> str r3,[r2,#0x4] (GhidraScript)  
+INFO  DumpAll.java> pop {r4,pc} (GhidraScript)  
+INFO  DumpAll.java> 
+void FUN_00302076(int param_1,undefined4 *param_2)
+
+{
+  *(undefined4 *)(param_1 + 0x7c) = *param_2;
+  *(undefined4 *)(param_1 + 0x80) = param_2[1];
+  *(undefined4 *)(param_1 + (uint)*(byte *)(param_1 + 0x78) * 8 + 0x34) = param_2[2];
+  return;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_00302094 @ 00302094 === (GhidraScript)  
+INFO  DumpAll.java> push {r4,r5,r6,r7,r8,r9,r10,lr} (GhidraScript)  
+INFO  DumpAll.java> mov r10,r0 (GhidraScript)  
+INFO  DumpAll.java> mov r9,r1 (GhidraScript)  
+INFO  DumpAll.java> ldr.w r4,[r10,#0x8] (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r1,[r4,#0x78] (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r4,#0x30 (GhidraScript)  
+INFO  DumpAll.java> ldr.w r0,[r0,r1,lsl #0x3] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> bne 0x003020b6 (GhidraScript)  
+INFO  DumpAll.java> ldrh.w r8,[r4,#0x20] (GhidraScript)  
+INFO  DumpAll.java> b 0x003020ba (GhidraScript)  
+INFO  DumpAll.java> ldrh.w r8,[r4,#0x10] (GhidraScript)  
+INFO  DumpAll.java> cmp.w r9,#0x6e (GhidraScript)  
+INFO  DumpAll.java> bne 0x003020c6 (GhidraScript)  
+INFO  DumpAll.java> movs r5,#0x20 (GhidraScript)  
+INFO  DumpAll.java> movs r7,#0x1 (GhidraScript)  
+INFO  DumpAll.java> b 0x003020cc (GhidraScript)  
+INFO  DumpAll.java> mvn r5,#0x1f (GhidraScript)  
+INFO  DumpAll.java> movs r7,#0x0 (GhidraScript)  
+INFO  DumpAll.java> mul r1,r5,r7 (GhidraScript)  
+INFO  DumpAll.java> mul r0,r7,r8 (GhidraScript)  
+INFO  DumpAll.java> rsb r0,r1,r0, lsl #0x9 (GhidraScript)  
+INFO  DumpAll.java> ldr.w r1,[r4,#0x80] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,r1 (GhidraScript)  
+INFO  DumpAll.java> bne 0x0030213c (GhidraScript)  
+INFO  DumpAll.java> cmp.w r9,#0x6e (GhidraScript)  
+INFO  DumpAll.java> bne 0x00302114 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r10 (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[r4,#0x7c] (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302448 (GhidraScript)  
+INFO  DumpAll.java> mov r6,r0 (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r1,[r4,#0x78] (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r4,#0x30 (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r0,r1, lsl #0x3 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r0,#0x4] (GhidraScript)  
+INFO  DumpAll.java> adds r1,r0,r5 (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r2,[r4,#0x78] (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r4,#0x30 (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r0,r2, lsl #0x3 (GhidraScript)  
+INFO  DumpAll.java> str r1,[r0,#0x4] (GhidraScript)  
+INFO  DumpAll.java> movs r5,#0x0 (GhidraScript)  
+INFO  DumpAll.java> movs r7,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302124 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r10 (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[r4,#0x7c] (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302ee4 (GhidraScript)  
+INFO  DumpAll.java> mov r6,r0 (GhidraScript)  
+INFO  DumpAll.java> mvn r5,#0x1f (GhidraScript)  
+INFO  DumpAll.java> movs r7,#0x1 (GhidraScript)  
+INFO  DumpAll.java> cbnz r6,0x0030212c (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> pop.w {r4,r5,r6,r7,r8,r9,r10,pc} (GhidraScript)  
+INFO  DumpAll.java> str r6,[r4,#0x7c] (GhidraScript)  
+INFO  DumpAll.java> mul r0,r7,r8 (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r5,r0, lsl #0x9 (GhidraScript)  
+INFO  DumpAll.java> str.w r0,[r4,#0x80] (GhidraScript)  
+INFO  DumpAll.java> b 0x0030214c (GhidraScript)  
+INFO  DumpAll.java> adds r4,#0x80 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r4,#0x4] (GhidraScript)  
+INFO  DumpAll.java> add r0,r5 (GhidraScript)  
+INFO  DumpAll.java> sxtb r5,r0 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r4,#0x0] (GhidraScript)  
+INFO  DumpAll.java> add r0,r5 (GhidraScript)  
+INFO  DumpAll.java> str.w r0,[r4],#-0x80 (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r1,[r4,#0x78] (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r4,#0x30 (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r0,r1, lsl #0x3 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r0,#0x4] (GhidraScript)  
+INFO  DumpAll.java> adds r1,r0,r5 (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r2,[r4,#0x78] (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r4,#0x30 (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r0,r2, lsl #0x3 (GhidraScript)  
+INFO  DumpAll.java> str r1,[r0,#0x4] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> strb.w r0,[r4,#0x84] (GhidraScript)  
+INFO  DumpAll.java> mov r0,r10 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302360 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302128 (GhidraScript)  
+INFO  DumpAll.java> 
+undefined4 FUN_00302094(int param_1,int param_2)
+
+{
+  ushort uVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int iVar4;
+  int iVar5;
+  uint uVar6;
+  
+  iVar4 = *(int *)(param_1 + 8);
+  if (*(int *)(iVar4 + 0x30 + (uint)*(byte *)(iVar4 + 0x78) * 8) == 1) {
+    uVar1 = *(ushort *)(iVar4 + 0x20);
+  }
+  else {
+    uVar1 = *(ushort *)(iVar4 + 0x10);
+  }
+  if (param_2 != 0x6e) {
+    iVar5 = -0x20;
+  }
+  else {
+    iVar5 = 0x20;
+  }
+  uVar6 = (uint)(param_2 == 0x6e);
+  if (uVar6 * uVar1 * 0x200 - iVar5 * uVar6 == *(int *)(iVar4 + 0x80)) {
+    if (param_2 != 0x6e) {
+      iVar2 = FUN_00302ee4(param_1,*(undefined4 *)(iVar4 + 0x7c));
+      iVar5 = -0x20;
+    }
+    else {
+      iVar2 = FUN_00302448(param_1,*(undefined4 *)(iVar4 + 0x7c));
+      *(int *)(iVar4 + (uint)*(byte *)(iVar4 + 0x78) * 8 + 0x34) =
+           *(int *)(iVar4 + (uint)*(byte *)(iVar4 + 0x78) * 8 + 0x34) + iVar5;
+      iVar5 = 0;
+    }
+    if (iVar2 == 0) {
+      return 0;
+    }
+    *(int *)(iVar4 + 0x7c) = iVar2;
+    *(uint *)(iVar4 + 0x80) = iVar5 + (uint)(param_2 != 0x6e) * (uint)uVar1 * 0x200;
+  }
+  else {
+    iVar5 = (int)(char)(*(char *)(iVar4 + 0x84) + (char)iVar5);
+    *(int *)(iVar4 + 0x80) = *(int *)(iVar4 + 0x80) + iVar5;
+  }
+  *(int *)(iVar4 + (uint)*(byte *)(iVar4 + 0x78) * 8 + 0x34) =
+       *(int *)(iVar4 + (uint)*(byte *)(iVar4 + 0x78) * 8 + 0x34) + iVar5;
+  *(undefined1 *)(iVar4 + 0x84) = 0;
+  uVar3 = FUN_00302360(param_1);
+  return uVar3;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_00302178 @ 00302178 === (GhidraScript)  
+INFO  DumpAll.java> push {r4,r5,r6,r7,r8,r9,r10,lr} (GhidraScript)  
+INFO  DumpAll.java> mov r10,r0 (GhidraScript)  
+INFO  DumpAll.java> mov r8,r1 (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r0,[r8,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x2 (GhidraScript)  
+INFO  DumpAll.java> bne 0x003021bc (GhidraScript)  
+INFO  DumpAll.java> ldr.w r7,[r8,#0x24] (GhidraScript)  
+INFO  DumpAll.java> ldrd r1,r0,[r7,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,r1 (GhidraScript)  
+INFO  DumpAll.java> bcs 0x003021a8 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r10 (GhidraScript)  
+INFO  DumpAll.java> ldr.w r1,[r8,#0x14] (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302448 (GhidraScript)  
+INFO  DumpAll.java> mov r5,r0 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r7,#0x4] (GhidraScript)  
+INFO  DumpAll.java> adds r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> str r0,[r7,#0x4] (GhidraScript)  
+INFO  DumpAll.java> b 0x003021b6 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r10 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302f4c (GhidraScript)  
+INFO  DumpAll.java> mov r5,r0 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r7,#0x4] (GhidraScript)  
+INFO  DumpAll.java> adds r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> str r0,[r7,#0x4] (GhidraScript)  
+INFO  DumpAll.java> mov r0,r5 (GhidraScript)  
+INFO  DumpAll.java> pop.w {r4,r5,r6,r7,r8,r9,r10,pc} (GhidraScript)  
+INFO  DumpAll.java> ldr.w r4,[r8,#0x24] (GhidraScript)  
+INFO  DumpAll.java> mov.w r9,#0x0 (GhidraScript)  
+INFO  DumpAll.java> cbz r4,0x003021ec (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r4,#0xd] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0xff (GhidraScript)  
+INFO  DumpAll.java> beq 0x003021ec (GhidraScript)  
+INFO  DumpAll.java> ldrb r1,[r4,#0xd] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r4,#0x0] (GhidraScript)  
+INFO  DumpAll.java> ldr.w r5,[r0,r1,lsl #0x2] (GhidraScript)  
+INFO  DumpAll.java> cbnz r5,0x003021dc (GhidraScript)  
+INFO  DumpAll.java> mov.w r9,#0x1 (GhidraScript)  
+INFO  DumpAll.java> b 0x003021f0 (GhidraScript)  
+INFO  DumpAll.java> and r0,r5,#0x80000000 (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x003021e8 (GhidraScript)  
+INFO  DumpAll.java> mov.w r9,#0x2 (GhidraScript)  
+INFO  DumpAll.java> b 0x003021f0 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r5 (GhidraScript)  
+INFO  DumpAll.java> b 0x003021b8 (GhidraScript)  
+INFO  DumpAll.java> mov.w r9,#0x0 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r10 (GhidraScript)  
+INFO  DumpAll.java> ldr.w r1,[r8,#0x14] (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302448 (GhidraScript)  
+INFO  DumpAll.java> mov r6,r0 (GhidraScript)  
+INFO  DumpAll.java> cbnz r6,0x00302202 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x003021b8 (GhidraScript)  
+INFO  DumpAll.java> cbz r4,0x0030220a (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r4,#0x8] (GhidraScript)  
+INFO  DumpAll.java> adds r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> str r0,[r4,#0x8] (GhidraScript)  
+INFO  DumpAll.java> cmp.w r9,#0x0 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00302214 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r6 (GhidraScript)  
+INFO  DumpAll.java> b 0x003021b8 (GhidraScript)  
+INFO  DumpAll.java> cmp.w r9,#0x1 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00302244 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r4,#0xd] (GhidraScript)  
+INFO  DumpAll.java> subs r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[r4,#0x0] (GhidraScript)  
+INFO  DumpAll.java> ldr.w r0,[r1,r0,lsl #0x2] (GhidraScript)  
+INFO  DumpAll.java> adds r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> cmp r0,r6 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00302236 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x0030229c] (GhidraScript)  
+INFO  DumpAll.java> ldrb r2,[r4,#0xd] (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[r4,#0x0] (GhidraScript)  
+INFO  DumpAll.java> str.w r0,[r1,r2,lsl #0x2] (GhidraScript)  
+INFO  DumpAll.java> b 0x00302244 (GhidraScript)  
+INFO  DumpAll.java> ldrb r1,[r4,#0xd] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r4,#0x0] (GhidraScript)  
+INFO  DumpAll.java> str.w r6,[r0,r1,lsl #0x2] (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r4,#0xd] (GhidraScript)  
+INFO  DumpAll.java> adds r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r4,#0xd] (GhidraScript)  
+INFO  DumpAll.java> cmp.w r9,#0x2 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00302276 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r4,#0xd] (GhidraScript)  
+INFO  DumpAll.java> subs r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[r4,#0x0] (GhidraScript)  
+INFO  DumpAll.java> ldr.w r0,[r1,r0,lsl #0x2] (GhidraScript)  
+INFO  DumpAll.java> adds r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> bic r1,r5,#0x80000000 (GhidraScript)  
+INFO  DumpAll.java> add r0,r1 (GhidraScript)  
+INFO  DumpAll.java> cmp r0,r6 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00302270 (GhidraScript)  
+INFO  DumpAll.java> adds r0,r5,#0x1 (GhidraScript)  
+INFO  DumpAll.java> ldrb r2,[r4,#0xd] (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[r4,#0x0] (GhidraScript)  
+INFO  DumpAll.java> str.w r0,[r1,r2,lsl #0x2] (GhidraScript)  
+INFO  DumpAll.java> mov.w r9,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302276 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r4,#0xd] (GhidraScript)  
+INFO  DumpAll.java> adds r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r4,#0xd] (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r4,#0xd] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x80 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00302282 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0xff (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r4,#0xd] (GhidraScript)  
+INFO  DumpAll.java> b 0x00302296 (GhidraScript)  
+INFO  DumpAll.java> cmp.w r9,#0x2 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00302296 (GhidraScript)  
+INFO  DumpAll.java> ldrb r1,[r4,#0xd] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r4,#0x0] (GhidraScript)  
+INFO  DumpAll.java> str.w r6,[r0,r1,lsl #0x2] (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r4,#0xd] (GhidraScript)  
+INFO  DumpAll.java> adds r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r4,#0xd] (GhidraScript)  
+INFO  DumpAll.java> mov r0,r6 (GhidraScript)  
+INFO  DumpAll.java> b 0x003021b8 (GhidraScript)  
+INFO  DumpAll.java> 
+uint FUN_00302178(undefined4 param_1,char *param_2)
+
+{
+  uint uVar1;
+  int *piVar2;
+  uint unaff_r5;
+  uint *puVar3;
+  int iVar4;
+  
+  if (*param_2 == '\x02') {
+    puVar3 = *(uint **)(param_2 + 0x24);
+    if (puVar3[1] < *puVar3) {
+      uVar1 = FUN_00302448(param_1,*(undefined4 *)(param_2 + 0x14));
+      puVar3[1] = puVar3[1] + 1;
+    }
+    else {
+      uVar1 = thunk_EXT_FUN_118600e0(param_1);
+      puVar3[1] = puVar3[1] + 1;
+    }
+  }
+  else {
+    piVar2 = *(int **)(param_2 + 0x24);
+    if ((piVar2 == (int *)0x0) || (*(char *)((int)piVar2 + 0xd) == -1)) {
+      iVar4 = 0;
+    }
+    else {
+      unaff_r5 = *(uint *)(*piVar2 + (uint)*(byte *)((int)piVar2 + 0xd) * 4);
+      if (unaff_r5 == 0) {
+        iVar4 = 1;
+      }
+      else {
+        if ((unaff_r5 & 0x80000000) == 0) {
+          return unaff_r5;
+        }
+        iVar4 = 2;
+      }
+    }
+    uVar1 = FUN_00302448(param_1,*(undefined4 *)(param_2 + 0x14));
+    if (uVar1 == 0) {
+      uVar1 = 0;
+    }
+    else {
+      if (piVar2 != (int *)0x0) {
+        piVar2[2] = piVar2[2] + 1;
+      }
+      if (iVar4 != 0) {
+        if (iVar4 == 1) {
+          if (*(int *)(*piVar2 + (*(byte *)((int)piVar2 + 0xd) - 1) * 4) + 1U == uVar1) {
+            *(undefined4 *)(*piVar2 + (uint)*(byte *)((int)piVar2 + 0xd) * 4) = DAT_0030229c;
+          }
+          else {
+            *(uint *)(*piVar2 + (uint)*(byte *)((int)piVar2 + 0xd) * 4) = uVar1;
+            *(char *)((int)piVar2 + 0xd) = *(char *)((int)piVar2 + 0xd) + '\x01';
+          }
+        }
+        if (iVar4 == 2) {
+          if (*(int *)(*piVar2 + (*(byte *)((int)piVar2 + 0xd) - 1) * 4) + 1 +
+              (unaff_r5 & 0x7fffffff) == uVar1) {
+            *(uint *)(*piVar2 + (uint)*(byte *)((int)piVar2 + 0xd) * 4) = unaff_r5 + 1;
+            iVar4 = 0;
+          }
+          else {
+            *(char *)((int)piVar2 + 0xd) = *(char *)((int)piVar2 + 0xd) + '\x01';
+          }
+        }
+        if (*(char *)((int)piVar2 + 0xd) == -0x80) {
+          *(undefined1 *)((int)piVar2 + 0xd) = 0xff;
+        }
+        else if (iVar4 == 2) {
+          *(uint *)(*piVar2 + (uint)*(byte *)((int)piVar2 + 0xd) * 4) = uVar1;
+          *(char *)((int)piVar2 + 0xd) = *(char *)((int)piVar2 + 0xd) + '\x01';
+        }
+      }
+    }
+  }
+  return uVar1;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_003022a0 @ 003022a0 === (GhidraScript)  
+INFO  DumpAll.java> push {r3,r4,r5,r6,r7,r8,r9,r10,r11,lr} (GhidraScript)  
+INFO  DumpAll.java> mov r7,r0 (GhidraScript)  
+INFO  DumpAll.java> mov r8,r1 (GhidraScript)  
+INFO  DumpAll.java> ldr r4,[r7,#0x8] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r4,#0x7c] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> bne 0x003022b8 (GhidraScript)  
+INFO  DumpAll.java> ldrh r1,[r4,#0x20] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r4,#0x1c] (GhidraScript)  
+INFO  DumpAll.java> subs r6,r0,r1 (GhidraScript)  
+INFO  DumpAll.java> b 0x003022c4 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r4,#0x7c] (GhidraScript)  
+INFO  DumpAll.java> subs r0,r0,#0x2 (GhidraScript)  
+INFO  DumpAll.java> ldrh r2,[r4,#0x10] (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[r4,#0x1c] (GhidraScript)  
+INFO  DumpAll.java> mla r6,r0,r2,r1 (GhidraScript)  
+INFO  DumpAll.java> ldr.w r0,[r4,#0x80] (GhidraScript)  
+INFO  DumpAll.java> add.w r6,r6,r0, lsr #0x9 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r4,#0x4] (GhidraScript)  
+INFO  DumpAll.java> adds r5,r0,r6 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x0030234c] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r0,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cmp r5,r0 (GhidraScript)  
+INFO  DumpAll.java> bcc 0x003022de (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x00302350] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r0,#0x0] (GhidraScript)  
+INFO  DumpAll.java> add r5,r0 (GhidraScript)  
+INFO  DumpAll.java> cmp.w r8,#0x1 (GhidraScript)  
+INFO  DumpAll.java> bne 0x003022ea (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[0x00302354] (GhidraScript)  
+INFO  DumpAll.java> str r0,[r1,#0x0] (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x2d (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0x0 (GhidraScript)  
+INFO  DumpAll.java> mov r1,r2 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r2 (GhidraScript)  
+INFO  DumpAll.java> bl 0x0030204c (GhidraScript)  
+INFO  DumpAll.java> mov r10,r0 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x00302354] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r0,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,r5 (GhidraScript)  
+INFO  DumpAll.java> beq 0x0030233c (GhidraScript)  
+INFO  DumpAll.java> mov r3,r8 (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0x1 (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[0x00302358] (GhidraScript)  
+INFO  DumpAll.java> mov r0,r5 (GhidraScript)  
+INFO  DumpAll.java> ldr.w r12,[0x0030235c] (GhidraScript)  
+INFO  DumpAll.java> str r7,[sp,#0x0] (GhidraScript)  
+INFO  DumpAll.java> ldr.w r12,[r12,#0x0] (GhidraScript)  
+INFO  DumpAll.java> blx r12 (GhidraScript)  
+INFO  DumpAll.java> mov r9,r0 (GhidraScript)  
+INFO  DumpAll.java> cmp.w r9,#0x0 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00302338 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x2 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r4,#0x1] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[0x00302354] (GhidraScript)  
+INFO  DumpAll.java> str r0,[r1,#0x0] (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x2e (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0x0 (GhidraScript)  
+INFO  DumpAll.java> mov r1,r2 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r10 (GhidraScript)  
+INFO  DumpAll.java> bl 0x0030204c (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> pop.w {r3,r4,r5,r6,r7,r8,r9,r10,r11,pc} (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x00302354] (GhidraScript)  
+INFO  DumpAll.java> str r5,[r0,#0x0] (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x2e (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0x0 (GhidraScript)  
+INFO  DumpAll.java> mov r1,r2 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r10 (GhidraScript)  
+INFO  DumpAll.java> bl 0x0030204c (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302334 (GhidraScript)  
+INFO  DumpAll.java> 
+undefined4 FUN_003022a0(int param_1,int param_2,undefined4 param_3,int param_4)
+
+{
+  undefined4 uVar1;
+  int iVar2;
+  uint uVar3;
+  int iVar4;
+  
+  iVar2 = *(int *)(param_1 + 8);
+  if (*(int *)(iVar2 + 0x7c) == 1) {
+    iVar4 = *(int *)(iVar2 + 0x1c) - (uint)*(ushort *)(iVar2 + 0x20);
+  }
+  else {
+    iVar4 = (*(int *)(iVar2 + 0x7c) + -2) * (uint)*(ushort *)(iVar2 + 0x10) + *(int *)(iVar2 + 0x1c)
+    ;
+  }
+  uVar3 = *(int *)(iVar2 + 4) + iVar4 + (*(uint *)(iVar2 + 0x80) >> 9);
+  if (*DAT_0030234c <= uVar3) {
+    uVar3 = uVar3 + *DAT_00302350;
+  }
+  if (param_2 == 1) {
+    *DAT_00302354 = 0;
+  }
+  uVar1 = FUN_0030204c(0,0,0,0x2d,param_4);
+  if (*DAT_00302354 != uVar3) {
+    iVar4 = (*(code *)*DAT_0030235c)(uVar3,DAT_00302358,1,param_2,param_1);
+    if (iVar4 != 0) {
+      *(undefined1 *)(iVar2 + 1) = 2;
+      *DAT_00302354 = 0;
+      FUN_0030204c(uVar1,0,0,0x2e);
+      return 0;
+    }
+    *DAT_00302354 = uVar3;
+    param_4 = param_1;
+  }
+  FUN_0030204c(uVar1,0,0,0x2e,param_4);
+  return 1;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_00302360 @ 00302360 === (GhidraScript)  
+INFO  DumpAll.java> push {r4,r5,r6,lr} (GhidraScript)  
+INFO  DumpAll.java> mov r4,r0 (GhidraScript)  
+INFO  DumpAll.java> ldr r5,[r4,#0x8] (GhidraScript)  
+INFO  DumpAll.java> movs r1,#0x0 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r4 (GhidraScript)  
+INFO  DumpAll.java> bl 0x003022a0 (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> ble 0x00302380 (GhidraScript)  
+INFO  DumpAll.java> ldrh.w r0,[r5,#0x80] (GhidraScript)  
+INFO  DumpAll.java> ubfx r0,r0,#0x0,#0x9 (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[0x00302384] (GhidraScript)  
+INFO  DumpAll.java> add r0,r1 (GhidraScript)  
+INFO  DumpAll.java> pop {r4,r5,r6,pc} (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x0030237e (GhidraScript)  
+INFO  DumpAll.java> 
+int FUN_00302360(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = *(int *)(param_1 + 8);
+  iVar1 = FUN_003022a0(param_1,0);
+  if (iVar1 < 1) {
+    iVar1 = 0;
+  }
+  else {
+    iVar1 = (*(ushort *)(iVar2 + 0x80) & 0x1ff) + DAT_00302384;
+  }
+  return iVar1;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_00302388 @ 00302388 === (GhidraScript)  
+INFO  DumpAll.java> mov r3,r0 (GhidraScript)  
+INFO  DumpAll.java> cmp r2,#0x2 (GhidraScript)  
+INFO  DumpAll.java> bne 0x003023b0 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r3,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x85 (GhidraScript)  
+INFO  DumpAll.java> bne 0x003023ac (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x003023fc] (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r0,#0x0] (GhidraScript)  
+INFO  DumpAll.java> and r0,r0,#0x2 (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x003023a8 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r3,#0x4] (GhidraScript)  
+INFO  DumpAll.java> and r0,r0,#0x2 (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x2 (GhidraScript)  
+INFO  DumpAll.java> beq 0x003023ac (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> bx lr (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x003023aa (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r3,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x003023b8 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x003023aa (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r3,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0xe5 (GhidraScript)  
+INFO  DumpAll.java> beq 0x003023f6 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r3,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x2e (GhidraScript)  
+INFO  DumpAll.java> beq 0x003023f6 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r3,#0xb] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x8 (GhidraScript)  
+INFO  DumpAll.java> beq 0x003023f6 (GhidraScript)  
+INFO  DumpAll.java> cmp r1,#0x1 (GhidraScript)  
+INFO  DumpAll.java> beq 0x003023d4 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r3,#0xb] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0xf (GhidraScript)  
+INFO  DumpAll.java> beq 0x003023f2 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x003023fc] (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r0,#0x0] (GhidraScript)  
+INFO  DumpAll.java> and r0,r0,#0x2 (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x003023ee (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r3,#0xb] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0xf (GhidraScript)  
+INFO  DumpAll.java> beq 0x003023ee (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r3,#0xb] (GhidraScript)  
+INFO  DumpAll.java> and r0,r0,#0x2 (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x2 (GhidraScript)  
+INFO  DumpAll.java> beq 0x003023f2 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> b 0x003023aa (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x003023aa (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x003023aa (GhidraScript)  
+INFO  DumpAll.java> 
+undefined4 FUN_00302388(char *param_1,int param_2,int param_3)
+
+{
+  undefined4 uVar1;
+  
+  if (param_3 == 2) {
+    if ((*param_1 == -0x7b) && (((*DAT_003023fc & 2) != 0 || ((param_1[4] & 2U) != 2)))) {
+      uVar1 = 1;
+    }
+    else {
+      uVar1 = 0;
+    }
+  }
+  else if (*param_1 == '\0') {
+    uVar1 = 0;
+  }
+  else if (((*param_1 == -0x1b) || (*param_1 == '.')) || (param_1[0xb] == '\b')) {
+    uVar1 = 0;
+  }
+  else if (((param_2 == 1) || (param_1[0xb] != '\x0f')) &&
+          (((*DAT_003023fc & 2) != 0 || ((param_1[0xb] == '\x0f' || ((param_1[0xb] & 2U) != 2))))))
+  {
+    uVar1 = 1;
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_00302400 @ 00302400 === (GhidraScript)  
+INFO  DumpAll.java> ldr r2,[r0,#0x7c] (GhidraScript)  
+INFO  DumpAll.java> str r2,[r1,#0x0] (GhidraScript)  
+INFO  DumpAll.java> ldr.w r2,[r0,#0x80] (GhidraScript)  
+INFO  DumpAll.java> str r2,[r1,#0x4] (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r3,[r0,#0x78] (GhidraScript)  
+INFO  DumpAll.java> add.w r2,r0,#0x30 (GhidraScript)  
+INFO  DumpAll.java> add.w r2,r2,r3, lsl #0x3 (GhidraScript)  
+INFO  DumpAll.java> ldr r2,[r2,#0x4] (GhidraScript)  
+INFO  DumpAll.java> str r2,[r1,#0x8] (GhidraScript)  
+INFO  DumpAll.java> bx lr (GhidraScript)  
+INFO  DumpAll.java> 
+void FUN_00302400(int param_1,undefined4 *param_2)
+
+{
+  *param_2 = *(undefined4 *)(param_1 + 0x7c);
+  param_2[1] = *(undefined4 *)(param_1 + 0x80);
+  param_2[2] = *(undefined4 *)(param_1 + (uint)*(byte *)(param_1 + 0x78) * 8 + 0x34);
+  return;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_0030241c @ 0030241c === (GhidraScript)  
+INFO  DumpAll.java> push {r4,r5,r6,r7,r8,lr} (GhidraScript)  
+INFO  DumpAll.java> mov r8,r0 (GhidraScript)  
+INFO  DumpAll.java> mov r5,r1 (GhidraScript)  
+INFO  DumpAll.java> mov r6,r2 (GhidraScript)  
+INFO  DumpAll.java> mov r4,r5 (GhidraScript)  
+INFO  DumpAll.java> movs r7,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302440 (GhidraScript)  
+INFO  DumpAll.java> mov r1,r4 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r8 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302448 (GhidraScript)  
+INFO  DumpAll.java> mov r4,r0 (GhidraScript)  
+INFO  DumpAll.java> cbnz r4,0x0030243e (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> pop.w {r4,r5,r6,r7,r8,pc} (GhidraScript)  
+INFO  DumpAll.java> adds r7,r7,#0x1 (GhidraScript)  
+INFO  DumpAll.java> cmp r7,r6 (GhidraScript)  
+INFO  DumpAll.java> bcc 0x0030242c (GhidraScript)  
+INFO  DumpAll.java> mov r0,r4 (GhidraScript)  
+INFO  DumpAll.java> b 0x0030243a (GhidraScript)  
+INFO  DumpAll.java> 
+int FUN_0030241c(undefined4 param_1,int param_2,uint param_3)
+
+{
+  uint uVar1;
+  
+  uVar1 = 0;
+  while( true ) {
+    if (param_3 <= uVar1) {
+      return param_2;
+    }
+    param_2 = FUN_00302448(param_1,param_2);
+    if (param_2 == 0) break;
+    uVar1 = uVar1 + 1;
+  }
+  return 0;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_00302448 @ 00302448 === (GhidraScript)  
+INFO  DumpAll.java> push {r4,r5,r6,r7,r8,r9,r10,r11,lr} (GhidraScript)  
+INFO  DumpAll.java> sub sp,#0x14 (GhidraScript)  
+INFO  DumpAll.java> mov r6,r0 (GhidraScript)  
+INFO  DumpAll.java> mov r4,r1 (GhidraScript)  
+INFO  DumpAll.java> ldr r7,[r6,#0x8] (GhidraScript)  
+INFO  DumpAll.java> cmp r4,#0x2 (GhidraScript)  
+INFO  DumpAll.java> bcs 0x00302460 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> add sp,#0x14 (GhidraScript)  
+INFO  DumpAll.java> pop.w {r4,r5,r6,r7,r8,r9,r10,r11,pc} (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r6,#0x1] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x2 (GhidraScript)  
+INFO  DumpAll.java> bne 0x0030247e (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r7,#0x0] (GhidraScript)  
+INFO  DumpAll.java> and r0,r0,#0x80 (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x0030247e (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r7,#0x18] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,r4 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00302478 (GhidraScript)  
+INFO  DumpAll.java> adds r5,r4,#0x1 (GhidraScript)  
+INFO  DumpAll.java> b 0x0030247a (GhidraScript)  
+INFO  DumpAll.java> movs r5,#0x0 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r5 (GhidraScript)  
+INFO  DumpAll.java> b 0x0030245a (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r6,#0x1] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00302492 (GhidraScript)  
+INFO  DumpAll.java> lsl.w r10,r4,#0x2 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x10 (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0x4] (GhidraScript)  
+INFO  DumpAll.java> mvn r9,#0xf0000000 (GhidraScript)  
+INFO  DumpAll.java> b 0x0030249e (GhidraScript)  
+INFO  DumpAll.java> lsl.w r10,r4,#0x1 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0x4] (GhidraScript)  
+INFO  DumpAll.java> movw r9,#0xffff (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r7,#0x14] (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r0,r10, lsr #0x9 (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0xc] (GhidraScript)  
+INFO  DumpAll.java> ubfx r11,r10,#0x0,#0x9 (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x2d (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0x0 (GhidraScript)  
+INFO  DumpAll.java> mov r1,r2 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r2 (GhidraScript)  
+INFO  DumpAll.java> bl 0x0030204c (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0x10] (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[r7,#0x4] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0xc] (GhidraScript)  
+INFO  DumpAll.java> add.w r8,r1,r0 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x00302538] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r0,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,r8 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00302502 (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x0 (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0x1 (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[0x0030253c] (GhidraScript)  
+INFO  DumpAll.java> mov r0,r8 (GhidraScript)  
+INFO  DumpAll.java> ldr.w r12,[0x00302540] (GhidraScript)  
+INFO  DumpAll.java> str r6,[sp,#0x0] (GhidraScript)  
+INFO  DumpAll.java> ldr.w r12,[r12,#0x0] (GhidraScript)  
+INFO  DumpAll.java> blx r12 (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0x8] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x8] (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x003024fc (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x2 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r7,#0x1] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[0x00302538] (GhidraScript)  
+INFO  DumpAll.java> str r0,[r1,#0x0] (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x2e (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0x0 (GhidraScript)  
+INFO  DumpAll.java> mov r1,r2 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x10] (GhidraScript)  
+INFO  DumpAll.java> bl 0x0030204c (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x0030245a (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x00302538] (GhidraScript)  
+INFO  DumpAll.java> str.w r8,[r0,#0x0] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x0030253c] (GhidraScript)  
+INFO  DumpAll.java> add r0,r11 (GhidraScript)  
+INFO  DumpAll.java> ldrh r5,[r0,#0x2] (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x4] (GhidraScript)  
+INFO  DumpAll.java> lsl.w r0,r5,r0 (GhidraScript)  
+INFO  DumpAll.java> bfc r0,#0x0,#0x10 (GhidraScript)  
+INFO  DumpAll.java> ldr r1,[0x0030253c] (GhidraScript)  
+INFO  DumpAll.java> ldrh.w r1,[r1,r11] (GhidraScript)  
+INFO  DumpAll.java> adds r5,r0,r1 (GhidraScript)  
+INFO  DumpAll.java> and.w r5,r5,r9 (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x2e (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0x0 (GhidraScript)  
+INFO  DumpAll.java> mov r1,r2 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x10] (GhidraScript)  
+INFO  DumpAll.java> bl 0x0030204c (GhidraScript)  
+INFO  DumpAll.java> bic r0,r9,#0x7 (GhidraScript)  
+INFO  DumpAll.java> cmp r0,r5 (GhidraScript)  
+INFO  DumpAll.java> bhi 0x00302534 (GhidraScript)  
+INFO  DumpAll.java> movs r5,#0x0 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r5 (GhidraScript)  
+INFO  DumpAll.java> b 0x0030245a (GhidraScript)  
+INFO  DumpAll.java> 
+uint FUN_00302448(int param_1,uint param_2)
+
+{
+  int iVar1;
+  undefined4 uVar2;
+  int iVar3;
+  byte *pbVar4;
+  uint uVar5;
+  int local_34;
+  
+  pbVar4 = *(byte **)(param_1 + 8);
+  if (param_2 < 2) {
+    param_2 = 0;
+  }
+  else if ((*(char *)(param_1 + 1) == '\x02') && ((*pbVar4 & 0x80) != 0)) {
+    if (*(uint *)(pbVar4 + 0x18) == param_2) {
+      param_2 = 0;
+    }
+    else {
+      param_2 = param_2 + 1;
+    }
+  }
+  else {
+    if (*(char *)(param_1 + 1) == '\x01') {
+      param_2 = param_2 << 1;
+      local_34 = 0;
+      uVar5 = 0xffff;
+    }
+    else {
+      param_2 = param_2 << 2;
+      local_34 = 0x10;
+      uVar5 = 0xfffffff;
+    }
+    iVar1 = *(int *)(pbVar4 + 0x14);
+    uVar2 = FUN_0030204c(0,0,0,0x2d);
+    iVar1 = *(int *)(pbVar4 + 4) + iVar1 + (param_2 >> 9);
+    if (*DAT_00302538 != iVar1) {
+      iVar3 = (*(code *)*DAT_00302540)(iVar1,DAT_0030253c,1,0,param_1);
+      if (iVar3 != 0) {
+        pbVar4[1] = 2;
+        *DAT_00302538 = 0;
+        FUN_0030204c(uVar2,0,0,0x2e);
+        return 0;
+      }
+      *DAT_00302538 = iVar1;
+    }
+    param_2 = ((uint)*(ushort *)(DAT_0030253c + (param_2 & 0x1ff) + 2) << local_34 & 0xffff0000) +
+              (uint)*(ushort *)(DAT_0030253c + (param_2 & 0x1ff)) & uVar5;
+    FUN_0030204c(uVar2,0,0,0x2e);
+    if ((uVar5 & 0xfffffff8) <= param_2) {
+      param_2 = 0;
+    }
+  }
+  return param_2;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_00302544 @ 00302544 === (GhidraScript)  
+INFO  DumpAll.java> push {r4,r5,r6,r7,lr} (GhidraScript)  
+INFO  DumpAll.java> mov r3,r0 (GhidraScript)  
+INFO  DumpAll.java> mov r5,r1 (GhidraScript)  
+INFO  DumpAll.java> movs r1,#0x0 (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302590 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x003025b4] (GhidraScript)  
+INFO  DumpAll.java> lsls r0,r2 (GhidraScript)  
+INFO  DumpAll.java> and r0,r0,#0x80000000 (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x0030258c (GhidraScript)  
+INFO  DumpAll.java> adds r0,r2,#0x1 (GhidraScript)  
+INFO  DumpAll.java> ldr r7,[0x003025b4] (GhidraScript)  
+INFO  DumpAll.java> lsls r7,r0 (GhidraScript)  
+INFO  DumpAll.java> and r0,r7,#0x80000000 (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x0030258c (GhidraScript)  
+INFO  DumpAll.java> ldrh r0,[r5,r1] (GhidraScript)  
+INFO  DumpAll.java> sxth r4,r0 (GhidraScript)  
+INFO  DumpAll.java> cbnz r4,0x0030256e (GhidraScript)  
+INFO  DumpAll.java> b 0x00302594 (GhidraScript)  
+INFO  DumpAll.java> adds r0,r2,#0x1 (GhidraScript)  
+INFO  DumpAll.java> ldrb r6,[r3,r0] (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r3,r2] (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r0,r6, lsl #0x8 (GhidraScript)  
+INFO  DumpAll.java> sxth r6,r0 (GhidraScript)  
+INFO  DumpAll.java> cmp r4,r6 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00302584 (GhidraScript)  
+INFO  DumpAll.java> adds r0,r1,#0x2 (GhidraScript)  
+INFO  DumpAll.java> uxtb r1,r0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302588 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> pop {r4,r5,r6,r7,pc} (GhidraScript)  
+INFO  DumpAll.java> adds r0,r2,#0x1 (GhidraScript)  
+INFO  DumpAll.java> uxtb r2,r0 (GhidraScript)  
+INFO  DumpAll.java> adds r0,r2,#0x1 (GhidraScript)  
+INFO  DumpAll.java> uxtb r2,r0 (GhidraScript)  
+INFO  DumpAll.java> cmp r2,#0x20 (GhidraScript)  
+INFO  DumpAll.java> blt 0x00302550 (GhidraScript)  
+INFO  DumpAll.java> nop (GhidraScript)  
+INFO  DumpAll.java> mov r7,r1 (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r1,r7, lsr #0x1f (GhidraScript)  
+INFO  DumpAll.java> asrs r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> sub.w r0,r1,r0, lsl #0x1 (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x003025ae (GhidraScript)  
+INFO  DumpAll.java> mov r12,r1 (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r12,r12, lsr #0x1f (GhidraScript)  
+INFO  DumpAll.java> asrs r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> b 0x003025b0 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> uxtb r0,r0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302586 (GhidraScript)  
+INFO  DumpAll.java> 
+undefined1 FUN_00302544(int param_1,int param_2)
+
+{
+  undefined1 uVar1;
+  uint uVar2;
+  uint uVar3;
+  
+  uVar2 = 0;
+  for (uVar3 = 0; uVar3 < 0x20; uVar3 = uVar3 + 1 & 0xff) {
+    if (((DAT_003025b4 << uVar3 & 0x80000000U) != 0) &&
+       ((DAT_003025b4 << (uVar3 + 1 & 0xff) & 0x80000000U) != 0)) {
+      if (*(short *)(param_2 + uVar2) == 0) break;
+      if (*(short *)(param_2 + uVar2) !=
+          CONCAT11(*(undefined1 *)(param_1 + uVar3 + 1),*(undefined1 *)(param_1 + uVar3))) {
+        return 0;
+      }
+      uVar2 = uVar2 + 2 & 0xff;
+      uVar3 = uVar3 + 1 & 0xff;
+    }
+  }
+  if (uVar2 == (uVar2 / 2) * 2) {
+    uVar1 = (undefined1)(uVar2 / 2);
+  }
+  else {
+    uVar1 = 0;
+  }
+  return uVar1;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_003025b8 @ 003025b8 === (GhidraScript)  
+INFO  DumpAll.java> push {r1,r2,r3,r4,r5,r6,r7,r8,r9,r10,r11,lr} (GhidraScript)  
+INFO  DumpAll.java> mov r8,r0 (GhidraScript)  
+INFO  DumpAll.java> mov r7,r1 (GhidraScript)  
+INFO  DumpAll.java> ldr.w r10,[r8,#0x8] (GhidraScript)  
+INFO  DumpAll.java> mov r1,sp (GhidraScript)  
+INFO  DumpAll.java> mov r0,r10 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302400 (GhidraScript)  
+INFO  DumpAll.java> mov.w r9,#0x0 (GhidraScript)  
+INFO  DumpAll.java> movs r4,#0x0 (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x2d (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0x0 (GhidraScript)  
+INFO  DumpAll.java> mov r1,r2 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r2 (GhidraScript)  
+INFO  DumpAll.java> bl 0x0030204c (GhidraScript)  
+INFO  DumpAll.java> mov r11,r0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302638 (GhidraScript)  
+INFO  DumpAll.java> movs r1,#0x70 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r8 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302094 (GhidraScript)  
+INFO  DumpAll.java> mov r6,r0 (GhidraScript)  
+INFO  DumpAll.java> cbz r6,0x003025fa (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r6,#0xb] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0xf (GhidraScript)  
+INFO  DumpAll.java> bne 0x003025fa (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r6,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0xe5 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00302608 (GhidraScript)  
+INFO  DumpAll.java> ldrh.w r0,[r7,r4,lsl #0x1] (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x00302604 (GhidraScript)  
+INFO  DumpAll.java> movs r5,#0x1 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302606 (GhidraScript)  
+INFO  DumpAll.java> movs r5,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x0030263a (GhidraScript)  
+INFO  DumpAll.java> add.w r1,r7,r4, lsl #0x1 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r6 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302f56 (GhidraScript)  
+INFO  DumpAll.java> mov r9,r0 (GhidraScript)  
+INFO  DumpAll.java> cmp.w r9,#0x0 (GhidraScript)  
+INFO  DumpAll.java> bne 0x0030261e (GhidraScript)  
+INFO  DumpAll.java> movs r5,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x0030263a (GhidraScript)  
+INFO  DumpAll.java> cmp.w r9,#0xd (GhidraScript)  
+INFO  DumpAll.java> bne 0x00302634 (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r4,#0xd (GhidraScript)  
+INFO  DumpAll.java> uxth r4,r0 (GhidraScript)  
+INFO  DumpAll.java> ldrh.w r0,[r7,r4,lsl #0x1] (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x00302638 (GhidraScript)  
+INFO  DumpAll.java> movs r5,#0x1 (GhidraScript)  
+INFO  DumpAll.java> b 0x0030263a (GhidraScript)  
+INFO  DumpAll.java> movs r5,#0x1 (GhidraScript)  
+INFO  DumpAll.java> b 0x0030263a (GhidraScript)  
+INFO  DumpAll.java> b 0x003025e2 (GhidraScript)  
+INFO  DumpAll.java> nop (GhidraScript)  
+INFO  DumpAll.java> mov r1,sp (GhidraScript)  
+INFO  DumpAll.java> mov r0,r10 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302076 (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x2e (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0x0 (GhidraScript)  
+INFO  DumpAll.java> mov r1,r2 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r11 (GhidraScript)  
+INFO  DumpAll.java> bl 0x0030204c (GhidraScript)  
+INFO  DumpAll.java> mov r0,r5 (GhidraScript)  
+INFO  DumpAll.java> pop.w {r1,r2,r3,r4,r5,r6,r7,r8,r9,r10,r11,pc} (GhidraScript)  
+INFO  DumpAll.java> 
+undefined8 FUN_003025b8(int param_1,int param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  undefined4 uVar1;
+  char *pcVar2;
+  int iVar3;
+  uint uVar4;
+  undefined4 uVar5;
+  int iStack_30;
+  undefined4 uStack_2c;
+  undefined4 uStack_28;
+  
+  uVar5 = *(undefined4 *)(param_1 + 8);
+  iStack_30 = param_2;
+  uStack_2c = param_3;
+  uStack_28 = param_4;
+  FUN_00302400(uVar5,&iStack_30);
+  uVar4 = 0;
+  uVar1 = FUN_0030204c(0,0,0,0x2d);
+  do {
+    pcVar2 = (char *)FUN_00302094(param_1,0x70);
+    if (((pcVar2 == (char *)0x0) || (pcVar2[0xb] != '\x0f')) || (*pcVar2 == -0x1b)) {
+      uVar4 = (uint)(*(short *)(param_2 + uVar4 * 2) == 0);
+      goto code_r0x0030263c;
+    }
+    iVar3 = thunk_EXT_FUN_11840260(pcVar2,param_2 + uVar4 * 2);
+    if (iVar3 == 0) {
+      uVar4 = 0;
+      goto code_r0x0030263c;
+    }
+    if (iVar3 != 0xd) {
+      uVar4 = 1;
+      goto code_r0x0030263c;
+    }
+    uVar4 = uVar4 + 0xd & 0xffff;
+  } while (*(short *)(param_2 + uVar4 * 2) != 0);
+  uVar4 = 1;
+code_r0x0030263c:
+  FUN_00302076(uVar5,&iStack_30);
+  FUN_0030204c(uVar1,0,0,0x2e);
+  return CONCAT44(iStack_30,uVar4);
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_003029aa @ 003029aa === (GhidraScript)  
+INFO  DumpAll.java> mov r2,r0 (GhidraScript)  
+INFO  DumpAll.java> cmp r1,#0x2 (GhidraScript)  
+INFO  DumpAll.java> bne 0x003029b4 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r2,#0x4] (GhidraScript)  
+INFO  DumpAll.java> bx lr (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r2,#0xb] (GhidraScript)  
+INFO  DumpAll.java> b 0x003029b2 (GhidraScript)  
+INFO  DumpAll.java> 
+undefined1 FUN_003029aa(int param_1,int param_2)
+
+{
+  undefined1 uVar1;
+  
+  if (param_2 == 2) {
+    uVar1 = *(undefined1 *)(param_1 + 4);
+  }
+  else {
+    uVar1 = *(undefined1 *)(param_1 + 0xb);
+  }
+  return uVar1;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_003029b8 @ 003029b8 === (GhidraScript)  
+INFO  DumpAll.java> push {r4,r5,r6,r7,r8,lr} (GhidraScript)  
+INFO  DumpAll.java> mov r7,r0 (GhidraScript)  
+INFO  DumpAll.java> ldr r4,[r7,#0x8] (GhidraScript)  
+INFO  DumpAll.java> ldr r6,[r4,#0x7c] (GhidraScript)  
+INFO  DumpAll.java> movs r5,#0x0 (GhidraScript)  
+INFO  DumpAll.java> mov r1,r6 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r7 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302448 (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x003029d4 (GhidraScript)  
+INFO  DumpAll.java> adds r5,r5,#0x1 (GhidraScript)  
+INFO  DumpAll.java> mov r6,r0 (GhidraScript)  
+INFO  DumpAll.java> b 0x003029c4 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r4,#0x1] (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x003029de (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> pop.w {r4,r5,r6,r7,r8,pc} (GhidraScript)  
+INFO  DumpAll.java> cmp r6,#0x1 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00302a12 (GhidraScript)  
+INFO  DumpAll.java> ldrh r1,[r4,#0x10] (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r0,[r4,#0x78] (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r4,r0, lsl #0x3 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[r0,#0x34] (GhidraScript)  
+INFO  DumpAll.java> lsls r2,r1,#0x9 (GhidraScript)  
+INFO  DumpAll.java> udiv r0,r0,r2 (GhidraScript)  
+INFO  DumpAll.java> add r0,r5 (GhidraScript)  
+INFO  DumpAll.java> muls r0,r1 (GhidraScript)  
+INFO  DumpAll.java> lsls r0,r0,#0x9 (GhidraScript)  
+INFO  DumpAll.java> str r6,[r4,#0x7c] (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r2,[r4,#0x78] (GhidraScript)  
+INFO  DumpAll.java> add.w r2,r4,r2, lsl #0x3 (GhidraScript)  
+INFO  DumpAll.java> str r0,[r2,#0x34] (GhidraScript)  
+INFO  DumpAll.java> mov r0,r7 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302f6a (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x00302a18 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r6 (GhidraScript)  
+INFO  DumpAll.java> b 0x003029da (GhidraScript)  
+INFO  DumpAll.java> ldrh r1,[r4,#0x20] (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x003029fa (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x003029da (GhidraScript)  
+INFO  DumpAll.java> 
+int FUN_003029b8(int param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  int iVar4;
+  int iVar5;
+  
+  iVar4 = *(int *)(param_1 + 8);
+  iVar5 = 0;
+  iVar2 = *(int *)(iVar4 + 0x7c);
+  while (iVar1 = FUN_00302448(param_1,iVar2), iVar1 != 0) {
+    iVar5 = iVar5 + 1;
+    iVar2 = iVar1;
+  }
+  if (*(char *)(iVar4 + 1) == '\0') {
+    if (iVar2 == 1) {
+      uVar3 = (uint)*(ushort *)(iVar4 + 0x20);
+      iVar5 = 0;
+    }
+    else {
+      uVar3 = (uint)*(ushort *)(iVar4 + 0x10);
+      iVar5 = uVar3 * ((int)((ulonglong)*(uint *)(iVar4 + (uint)*(byte *)(iVar4 + 0x78) * 8 + 0x34)
+                            / ((ulonglong)*(ushort *)(iVar4 + 0x10) << 9)) + iVar5) * 0x200;
+    }
+    *(int *)(iVar4 + 0x7c) = iVar2;
+    *(int *)(iVar4 + (uint)*(byte *)(iVar4 + 0x78) * 8 + 0x34) = iVar5;
+    iVar4 = thunk_EXT_FUN_11800000(param_1,uVar3);
+    if (iVar4 == 0) {
+      iVar2 = 0;
+    }
+  }
+  else {
+    iVar2 = 0;
+  }
+  return iVar2;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_00302a1c @ 00302a1c === (GhidraScript)  
+INFO  DumpAll.java> push {r4,r5,r6,r7,r8,r9,r10,lr} (GhidraScript)  
+INFO  DumpAll.java> mov r7,r0 (GhidraScript)  
+INFO  DumpAll.java> mov r4,r1 (GhidraScript)  
+INFO  DumpAll.java> mov r9,r2 (GhidraScript)  
+INFO  DumpAll.java> mov.w r8,#0x0 (GhidraScript)  
+INFO  DumpAll.java> cbz r4,0x00302a32 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r7,#0x1] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x2 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00302a40 (GhidraScript)  
+INFO  DumpAll.java> mov r2,r9 (GhidraScript)  
+INFO  DumpAll.java> mov r1,r4 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r7 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00301904 (GhidraScript)  
+INFO  DumpAll.java> mov r8,r0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302aa6 (GhidraScript)  
+INFO  DumpAll.java> ldrh r0,[r4,#0x0] (GhidraScript)  
+INFO  DumpAll.java> movw r1,#0xfeff (GhidraScript)  
+INFO  DumpAll.java> cmp r0,r1 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00302a84 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r7 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302360 (GhidraScript)  
+INFO  DumpAll.java> mov r5,r0 (GhidraScript)  
+INFO  DumpAll.java> cbnz r5,0x00302a5a (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> pop.w {r4,r5,r6,r7,r8,r9,r10,pc} (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x2 (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0xb (GhidraScript)  
+INFO  DumpAll.java> mov r1,r4 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r5 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302062 (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x00302aa6 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x00302aac] (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r0,#0x0] (GhidraScript)  
+INFO  DumpAll.java> and r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x00302a78 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r5,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x2e (GhidraScript)  
+INFO  DumpAll.java> beq 0x00302a7e (GhidraScript)  
+INFO  DumpAll.java> ldr.w r8,[r4,#0x8] (GhidraScript)  
+INFO  DumpAll.java> b 0x00302aa6 (GhidraScript)  
+INFO  DumpAll.java> mov.w r8,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302aa6 (GhidraScript)  
+INFO  DumpAll.java> mov r2,r9 (GhidraScript)  
+INFO  DumpAll.java> mov r1,r4 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r7 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00301904 (GhidraScript)  
+INFO  DumpAll.java> mov r8,r0 (GhidraScript)  
+INFO  DumpAll.java> cmp.w r8,#0x0 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00302aa6 (GhidraScript)  
+INFO  DumpAll.java> adds r1,r4,#0x2 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r7 (GhidraScript)  
+INFO  DumpAll.java> bl 0x003025b8 (GhidraScript)  
+INFO  DumpAll.java> mov r6,r0 (GhidraScript)  
+INFO  DumpAll.java> cbnz r6,0x00302aa6 (GhidraScript)  
+INFO  DumpAll.java> mov.w r8,#0x0 (GhidraScript)  
+INFO  DumpAll.java> bic r0,r8,#0xff000000 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302a56 (GhidraScript)  
+INFO  DumpAll.java> 
+uint FUN_00302a1c(int param_1,short *param_2,undefined4 param_3)
+
+{
+  char *pcVar1;
+  int iVar2;
+  uint uVar3;
+  
+  uVar3 = 0;
+  if ((param_2 == (short *)0x0) || (*(char *)(param_1 + 1) == '\x02')) {
+    uVar3 = FUN_00301904(param_1,param_2,param_3);
+  }
+  else if (*param_2 == -0x101) {
+    uVar3 = FUN_00301904(param_1,param_2,param_3);
+    if ((uVar3 != 0) && (iVar2 = FUN_003025b8(param_1,param_2 + 1), iVar2 == 0)) {
+      uVar3 = 0;
+    }
+  }
+  else {
+    pcVar1 = (char *)FUN_00302360(param_1);
+    if (pcVar1 == (char *)0x0) {
+      return 0;
+    }
+    iVar2 = FUN_00302062(pcVar1,param_2,0xb,2);
+    if (iVar2 == 0) {
+      if (((*DAT_00302aac & 1) == 0) && (*pcVar1 == '.')) {
+        uVar3 = 0;
+      }
+      else {
+        uVar3 = *(uint *)(param_2 + 4);
+      }
+    }
+  }
+  return uVar3 & 0xffffff;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_00302ab0 @ 00302ab0 === (GhidraScript)  
+INFO  DumpAll.java> push {r4,r5,r6,r7,r8,r9,r10,r11,lr} (GhidraScript)  
+INFO  DumpAll.java> sub sp,#0x3c (GhidraScript)  
+INFO  DumpAll.java> mov r11,r0 (GhidraScript)  
+INFO  DumpAll.java> mov r7,r1 (GhidraScript)  
+INFO  DumpAll.java> mov r8,r2 (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x1 (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0x24 (GhidraScript)  
+INFO  DumpAll.java> movs r1,#0x0 (GhidraScript)  
+INFO  DumpAll.java> add r0,sp,#0x8 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302062 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0x0] (GhidraScript)  
+INFO  DumpAll.java> mov r9,r0 (GhidraScript)  
+INFO  DumpAll.java> ldr.w r0,[r11,#0x8] (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0x38] (GhidraScript)  
+INFO  DumpAll.java> add r1,sp,#0x2c (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x38] (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302400 (GhidraScript)  
+INFO  DumpAll.java> movs r1,#0x0 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x38] (GhidraScript)  
+INFO  DumpAll.java> strb.w r1,[r0,#0x84] (GhidraScript)  
+INFO  DumpAll.java> movs r4,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302b8e (GhidraScript)  
+INFO  DumpAll.java> movs r1,#0x6e (GhidraScript)  
+INFO  DumpAll.java> mov r0,r11 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302094 (GhidraScript)  
+INFO  DumpAll.java> mov r6,r0 (GhidraScript)  
+INFO  DumpAll.java> cbz r6,0x00302b0e (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r6,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0xc0 (GhidraScript)  
+INFO  DumpAll.java> blt 0x00302b0e (GhidraScript)  
+INFO  DumpAll.java> cmp r4,#0x1 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00302b1e (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[0x00302c28] (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r0,#0x0] (GhidraScript)  
+INFO  DumpAll.java> and r0,r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x00302b1e (GhidraScript)  
+INFO  DumpAll.java> ldrh r0,[r6,#0x2] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x2e (GhidraScript)  
+INFO  DumpAll.java> bne 0x00302b1e (GhidraScript)  
+INFO  DumpAll.java> add r1,sp,#0x2c (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x38] (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302076 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> add sp,#0x3c (GhidraScript)  
+INFO  DumpAll.java> pop.w {r4,r5,r6,r7,r8,r9,r10,r11,pc} (GhidraScript)  
+INFO  DumpAll.java> cbz r7,0x00302b6e (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r6,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0xc1 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00302b6e (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x0] (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x00302b6e (GhidraScript)  
+INFO  DumpAll.java> movs r5,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302b68 (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r9,#0x1 (GhidraScript)  
+INFO  DumpAll.java> ldrh.w r0,[r7,r0,lsl #0x1] (GhidraScript)  
+INFO  DumpAll.java> cbnz r0,0x00302b3e (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x1 (GhidraScript)  
+INFO  DumpAll.java> str r0,[sp,#0x0] (GhidraScript)  
+INFO  DumpAll.java> b 0x00302b6c (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r9,#0x1 (GhidraScript)  
+INFO  DumpAll.java> ldrh.w r1,[r7,r0,lsl #0x1] (GhidraScript)  
+INFO  DumpAll.java> adds r0,r5,#0x1 (GhidraScript)  
+INFO  DumpAll.java> ldrh.w r0,[r6,r0,lsl #0x1] (GhidraScript)  
+INFO  DumpAll.java> cmp r1,r0 (GhidraScript)  
+INFO  DumpAll.java> beq 0x00302b5c (GhidraScript)  
+INFO  DumpAll.java> add r1,sp,#0x2c (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x38] (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302076 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302b18 (GhidraScript)  
+INFO  DumpAll.java> adds r0,r5,#0x1 (GhidraScript)  
+INFO  DumpAll.java> uxtb r5,r0 (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r9,#0x1 (GhidraScript)  
+INFO  DumpAll.java> uxth.w r9,r0 (GhidraScript)  
+INFO  DumpAll.java> cmp r5,#0xf (GhidraScript)  
+INFO  DumpAll.java> blt 0x00302b2e (GhidraScript)  
+INFO  DumpAll.java> nop (GhidraScript)  
+INFO  DumpAll.java> sub.w r0,r8,#0x2 (GhidraScript)  
+INFO  DumpAll.java> cmp r0,r4 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00302b8a (GhidraScript)  
+INFO  DumpAll.java> cmp.w r8,#0x2 (GhidraScript)  
+INFO  DumpAll.java> ble 0x00302b8a (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x0 (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0x6 (GhidraScript)  
+INFO  DumpAll.java> add.w r1,r6,#0x1a (GhidraScript)  
+INFO  DumpAll.java> add r0,sp,#0x8 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302062 (GhidraScript)  
+INFO  DumpAll.java> adds r0,r4,#0x1 (GhidraScript)  
+INFO  DumpAll.java> sxth r4,r0 (GhidraScript)  
+INFO  DumpAll.java> cmp r4,r8 (GhidraScript)  
+INFO  DumpAll.java> blt 0x00302ae8 (GhidraScript)  
+INFO  DumpAll.java> movs r3,#0x0 (GhidraScript)  
+INFO  DumpAll.java> movs r2,#0x1e (GhidraScript)  
+INFO  DumpAll.java> adds r1,r6,#0x2 (GhidraScript)  
+INFO  DumpAll.java> add.w r0,sp,#0xe (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302062 (GhidraScript)  
+INFO  DumpAll.java> mov.w r10,#0x0 (GhidraScript)  
+INFO  DumpAll.java> movs r4,#0x11 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302bc8 (GhidraScript)  
+INFO  DumpAll.java> add r0,sp,#0x8 (GhidraScript)  
+INFO  DumpAll.java> ldrh.w r0,[r0,r4,lsl #0x1] (GhidraScript)  
+INFO  DumpAll.java> cbz r0,0x00302bb8 (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r10,#0x1 (GhidraScript)  
+INFO  DumpAll.java> and r10,r0,#0xff (GhidraScript)  
+INFO  DumpAll.java> add r0,sp,#0x8 (GhidraScript)  
+INFO  DumpAll.java> ldrh.w r0,[r0,r4,lsl #0x1] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x2e (GhidraScript)  
+INFO  DumpAll.java> bne 0x00302bc4 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302bcc (GhidraScript)  
+INFO  DumpAll.java> subs r0,r4,#0x1 (GhidraScript)  
+INFO  DumpAll.java> sxth r4,r0 (GhidraScript)  
+INFO  DumpAll.java> cmp r4,#0x0 (GhidraScript)  
+INFO  DumpAll.java> bge 0x00302ba8 (GhidraScript)  
+INFO  DumpAll.java> nop (GhidraScript)  
+INFO  DumpAll.java> cmp r4,#0x0 (GhidraScript)  
+INFO  DumpAll.java> blt 0x00302c0e (GhidraScript)  
+INFO  DumpAll.java> cmp.w r10,#0x4 (GhidraScript)  
+INFO  DumpAll.java> bgt 0x00302c0e (GhidraScript)  
+INFO  DumpAll.java> movs r5,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302c08 (GhidraScript)  
+INFO  DumpAll.java> adds r0,r4,#0x1 (GhidraScript)  
+INFO  DumpAll.java> add r1,sp,#0x8 (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r0,[r1,r0,lsl #0x1] (GhidraScript)  
+INFO  DumpAll.java> add r1,sp,#0x4 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r1,r5] (GhidraScript)  
+INFO  DumpAll.java> add r0,sp,#0x4 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r0,r5] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x61 (GhidraScript)  
+INFO  DumpAll.java> blt 0x00302c00 (GhidraScript)  
+INFO  DumpAll.java> add r0,sp,#0x4 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r0,r5] (GhidraScript)  
+INFO  DumpAll.java> cmp r0,#0x7a (GhidraScript)  
+INFO  DumpAll.java> bgt 0x00302c00 (GhidraScript)  
+INFO  DumpAll.java> add r0,sp,#0x4 (GhidraScript)  
+INFO  DumpAll.java> ldrb r0,[r0,r5] (GhidraScript)  
+INFO  DumpAll.java> subs r0,#0x20 (GhidraScript)  
+INFO  DumpAll.java> strb r0,[r1,r5] (GhidraScript)  
+INFO  DumpAll.java> adds r0,r5,#0x1 (GhidraScript)  
+INFO  DumpAll.java> uxtb r5,r0 (GhidraScript)  
+INFO  DumpAll.java> adds r0,r4,#0x1 (GhidraScript)  
+INFO  DumpAll.java> sxth r4,r0 (GhidraScript)  
+INFO  DumpAll.java> cmp r5,#0x3 (GhidraScript)  
+INFO  DumpAll.java> blt 0x00302bdc (GhidraScript)  
+INFO  DumpAll.java> b 0x00302c1c (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x20 (GhidraScript)  
+INFO  DumpAll.java> strb.w r0,[sp,#0x4] (GhidraScript)  
+INFO  DumpAll.java> strb.w r0,[sp,#0x5] (GhidraScript)  
+INFO  DumpAll.java> strb.w r0,[sp,#0x6] (GhidraScript)  
+INFO  DumpAll.java> add r1,sp,#0x2c (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x38] (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302076 (GhidraScript)  
+INFO  DumpAll.java> ldr r0,[sp,#0x4] (GhidraScript)  
+INFO  DumpAll.java> b 0x00302b18 (GhidraScript)  
+INFO  DumpAll.java> 
+undefined4 FUN_00302ab0(int param_1,int param_2,int param_3)
+
+{
+  bool bVar1;
+  byte bVar2;
+  int iVar3;
+  uint uVar4;
+  byte *unaff_r6;
+  uint uVar5;
+  undefined4 local_5c;
+  short asStack_58 [3];
+  undefined1 auStack_52 [30];
+  undefined1 auStack_34 [12];
+  int local_28;
+  
+  FUN_00302062(asStack_58,0,0x24,1);
+  bVar1 = false;
+  uVar5 = 0;
+  local_28 = *(int *)(param_1 + 8);
+  FUN_00302400(local_28,auStack_34);
+  *(undefined1 *)(local_28 + 0x84) = 0;
+  for (iVar3 = 0; iVar3 < param_3; iVar3 = (int)(short)((short)iVar3 + 1)) {
+    unaff_r6 = (byte *)FUN_00302094(param_1,0x6e);
+    if (((unaff_r6 == (byte *)0x0) || (*unaff_r6 < 0xc0)) ||
+       ((iVar3 == 1 && (((*DAT_00302c28 & 1) == 0 && (*(short *)(unaff_r6 + 2) == 0x2e)))))) {
+      FUN_00302076(local_28,auStack_34);
+      return 0;
+    }
+    if (((param_2 != 0) && (*unaff_r6 == 0xc1)) && (!bVar1)) {
+      for (uVar4 = 0; uVar4 < 0xf; uVar4 = uVar4 + 1 & 0xff) {
+        if (*(short *)(param_2 + (uVar5 + 1) * 2) == 0) {
+          bVar1 = true;
+          break;
+        }
+        if (*(short *)(param_2 + (uVar5 + 1) * 2) != *(short *)(unaff_r6 + (uVar4 + 1) * 2)) {
+          FUN_00302076(local_28,auStack_34);
+          return 0;
+        }
+        uVar5 = uVar5 + 1 & 0xffff;
+      }
+    }
+    if ((param_3 + -2 == iVar3) && (2 < param_3)) {
+      FUN_00302062(asStack_58,unaff_r6 + 0x1a,6,0);
+    }
+  }
+  FUN_00302062(auStack_52,unaff_r6 + 2,0x1e,0);
+  bVar2 = 0;
+  for (iVar3 = 0x11; -1 < iVar3; iVar3 = (int)(short)((short)iVar3 + -1)) {
+    if (asStack_58[iVar3] != 0) {
+      bVar2 = bVar2 + 1;
+    }
+    if (asStack_58[iVar3] == 0x2e) break;
+  }
+  if ((iVar3 < 0) || (4 < bVar2)) {
+    local_5c = CONCAT13(local_5c._3_1_,0x202020);
+  }
+  else {
+    for (uVar5 = 0; uVar5 < 3; uVar5 = uVar5 + 1 & 0xff) {
+      *(char *)((int)asStack_58 + (uVar5 - 4)) = (char)asStack_58[iVar3 + 1];
+      if ((0x60 < *(byte *)((int)asStack_58 + (uVar5 - 4))) &&
+         (*(byte *)((int)asStack_58 + (uVar5 - 4)) < 0x7b)) {
+        *(char *)((int)asStack_58 + (uVar5 - 4)) = *(char *)((int)asStack_58 + (uVar5 - 4)) + -0x20;
+      }
+      iVar3 = (int)(short)((short)iVar3 + 1);
+    }
+  }
+  FUN_00302076(local_28,auStack_34);
+  return local_5c;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === FUN_00302ee4 @ 00302ee4 === (GhidraScript)  
+INFO  DumpAll.java> push {r4,r5,r6,r7,r8,lr} (GhidraScript)  
+INFO  DumpAll.java> mov r7,r0 (GhidraScript)  
+INFO  DumpAll.java> mov r5,r1 (GhidraScript)  
+INFO  DumpAll.java> ldr.w r8,[r7,#0x8] (GhidraScript)  
+INFO  DumpAll.java> ldrb.w r1,[r8,#0x78] (GhidraScript)  
+INFO  DumpAll.java> add.w r0,r8,#0x30 (GhidraScript)  
+INFO  DumpAll.java> ldr.w r6,[r0,r1,lsl #0x3] (GhidraScript)  
+INFO  DumpAll.java> cmp r6,r5 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00302f06 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> pop.w {r4,r5,r6,r7,r8,pc} (GhidraScript)  
+INFO  DumpAll.java> b 0x00302f22 (GhidraScript)  
+INFO  DumpAll.java> mov r1,r6 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r7 (GhidraScript)  
+INFO  DumpAll.java> bl 0x00302448 (GhidraScript)  
+INFO  DumpAll.java> mov r4,r0 (GhidraScript)  
+INFO  DumpAll.java> cbnz r4,0x00302f18 (GhidraScript)  
+INFO  DumpAll.java> movs r0,#0x0 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302f02 (GhidraScript)  
+INFO  DumpAll.java> cmp r4,r5 (GhidraScript)  
+INFO  DumpAll.java> bne 0x00302f20 (GhidraScript)  
+INFO  DumpAll.java> mov r0,r6 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302f02 (GhidraScript)  
+INFO  DumpAll.java> mov r6,r4 (GhidraScript)  
+INFO  DumpAll.java> b 0x00302f08 (GhidraScript)  
+INFO  DumpAll.java> 
+int FUN_00302ee4(int param_1,int param_2)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar2 = *(int *)(*(int *)(param_1 + 8) + 0x30 + (uint)*(byte *)(*(int *)(param_1 + 8) + 0x78) * 8)
+  ;
+  if (iVar2 != param_2) {
+    while (iVar1 = FUN_00302448(param_1,iVar2), iVar1 != 0) {
+      if (iVar1 == param_2) {
+        return iVar2;
+      }
+      iVar2 = iVar1;
+    }
+  }
+  return 0;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === thunk_EXT_FUN_11840094 @ 00302f24 === (GhidraScript)  
+INFO  DumpAll.java> movw r12,#0x95 (GhidraScript)  
+INFO  DumpAll.java> movt r12,#0x1184 (GhidraScript)  
+INFO  DumpAll.java> bx r12 (GhidraScript)  
+INFO  DumpAll.java> 
+void thunk_EXT_FUN_11840094(void)
+
+{
+  (*(code *)&LAB_11840094)();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === thunk_EXT_FUN_118001b8 @ 00302f2e === (GhidraScript)  
+INFO  DumpAll.java> movw r12,#0x1b9 (GhidraScript)  
+INFO  DumpAll.java> movt r12,#0x1180 (GhidraScript)  
+INFO  DumpAll.java> bx r12 (GhidraScript)  
+INFO  DumpAll.java> 
+void thunk_EXT_FUN_118001b8(void)
+
+{
+  (*(code *)&LAB_118001b8)();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === thunk_EXT_FUN_1180027c @ 00302f38 === (GhidraScript)  
+INFO  DumpAll.java> movw r12,#0x27d (GhidraScript)  
+INFO  DumpAll.java> movt r12,#0x1180 (GhidraScript)  
+INFO  DumpAll.java> bx r12 (GhidraScript)  
+INFO  DumpAll.java> 
+void thunk_EXT_FUN_1180027c(void)
+
+{
+  (*(code *)&LAB_1180027c)();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === thunk_EXT_FUN_11840000 @ 00302f42 === (GhidraScript)  
+INFO  DumpAll.java> movw r12,#0x1 (GhidraScript)  
+INFO  DumpAll.java> movt r12,#0x1184 (GhidraScript)  
+INFO  DumpAll.java> bx r12 (GhidraScript)  
+INFO  DumpAll.java> 
+void thunk_EXT_FUN_11840000(void)
+
+{
+  (*(code *)&LAB_11840000)();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === thunk_EXT_FUN_118600e0 @ 00302f4c === (GhidraScript)  
+INFO  DumpAll.java> movw r12,#0xe1 (GhidraScript)  
+INFO  DumpAll.java> movt r12,#0x1186 (GhidraScript)  
+INFO  DumpAll.java> bx r12 (GhidraScript)  
+INFO  DumpAll.java> 
+void thunk_EXT_FUN_118600e0(void)
+
+{
+  (*(code *)&LAB_118600e0)();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === thunk_EXT_FUN_11840260 @ 00302f56 === (GhidraScript)  
+INFO  DumpAll.java> movw r12,#0x261 (GhidraScript)  
+INFO  DumpAll.java> movt r12,#0x1184 (GhidraScript)  
+INFO  DumpAll.java> bx r12 (GhidraScript)  
+INFO  DumpAll.java> 
+void thunk_EXT_FUN_11840260(void)
+
+{
+  (*(code *)&LAB_11840260)();
+  return;
+}
+
+ (GhidraScript)  
+INFO  DumpAll.java> === thunk_EXT_FUN_11800000 @ 00302f6a === (GhidraScript)  
+INFO  DumpAll.java> movw r12,#0x1 (GhidraScript)  
+INFO  DumpAll.java> movt r12,#0x1180 (GhidraScript)  
+INFO  DumpAll.java> bx r12 (GhidraScript)  
+INFO  DumpAll.java> 
+void thunk_EXT_FUN_11800000(void)
+
+{
+  (*(code *)&LAB_11800000)();
+  return;
+}
+
+ (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///home/andrew/Projects/mp3/firmware-re/work/fat32n/FAT32N.elf (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///home/andrew/Projects/mp3/firmware-re/work/fat32n/FAT32N.elf (HeadlessAnalyzer)  
+INFO  /FAT32N.elf: file created (andrew) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /FAT32N.elf (fat32n:/FAT32N.elf) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

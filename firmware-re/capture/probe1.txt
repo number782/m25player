@@ -1,0 +1,16 @@
+=== target: bus 3 ===
+idVendor=0x10d6 idProduct=0x10d6 bcdDevice=1.00 bcdUSB=2.00
+class=0x00 subclass=0x00 protocol=0x00 bMaxPacketSize0=64 numCfg=1
+interface[0] numAlt=1
+  alt[0] class=0xff sub=0xff proto=0xff nEP=2
+    ep 0x81 attrs=0x02 mps=512 interval=0
+    ep 0x02 attrs=0x02 mps=512 interval=0
+  CDB (36 bytes):
+12 00 00 00 00 00 00 24 00 00 00 00 00 00 00 00   |
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00   |
+00 00 00 00 
+  ascii: .......$............................
+  OUT accepted 36 byte(s)
+  IN returned 13 byte(s):
+55 53 42 53 6c 38 21 40 00 00 00 00 02 
+  ascii: USBSl8!@.....

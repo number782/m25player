@@ -1,0 +1,183 @@
+//开机参数
+CFG_KEY_ARRAY = 0[5, 6, 4, 1, 3, 10, 7, 1]; //按键定义
+
+//mainmenu ap参数
+//music-0 audible-1 video-2 pic-3 ebook-4 folder-5
+//voice-6 record-7 radio-8 tool-9 setting-10 bt-11 // 0[0,7, 11, 8, 4, 3,2,5,10];
+//MAINMENU_AP_ID_ARRAY = 0[0,7, 11, 8,4, 3,2,5,10]; //有效ap id
+MAINMENU_AP_ID_ARRAY = 0[0,7,11,8,4,10]; //有效ap id
+//MAINMENU_AP_ID_ARRAY = 0[0,7,8,4,10]; //有效ap id
+
+//setting ap config参数
+SETTING_AP_ID_LIGHTNESS = 10[1~11,1]; //背光等级1-11
+SETTING_AP_ID_THEME = 0[0~4,1]; //主题，蓝色0，绿色1，灰色2，粉红色3，红色4
+SETTING_AP_ID_SCREEN_SAVER_MODE = 0[0~4,1]; //屏幕保护模式：0-无，1-数字时钟，2-相册图画，3-关闭屏幕，4-演示模式
+SETTING_AP_ID_LIGHT_TIMER = 60[0~60,20];  //背光时间，以半秒为单位； 0-表示常亮 20-表示10秒。。。
+SETTING_AP_ID_SCREEN_SAVER_TIMER = 30[0~180,30]; //屏幕保护时间，以半秒为单位；0表示无屏保
+SETTING_AP_ID_SLEEP_TIMER = 0[0~99,1];  //睡眠时间，以分钟为单位；0表示不睡眠
+SETTING_AP_ID_TIME_FORMAT = 1[0,1]; //时间格式，0表示12小时制，1表示24小时制
+SETTING_AP_ID_DATE_FORMAT = 2[0,1,2,3]; //日期格式，0-DD_MM_YYYY 1-MM_DD_YYYY 2-YYYY_MM_DD 
+SETTING_AP_ID_LANGUAGE_ID = 2[0~23,1]; //语言种类
+SETTING_AP_ID_ONLINE_DEVICE = 0[0,1]; //PC连接首选项，0表示MSC，1表示MTP
+SETTING_AP_ID_AUTORUN_SET = 0[0,1]; //自动运行选项，0表示关闭，1表示开启
+SETTING_AP_ID_SUPPORT_CARD = 1[0,1]; //支持卡选项，0表示不支持卡，1表示支持卡
+SETTING_AP_ID_MUSIC_FROM = 4[0,1,2,3,4]; //音乐来源于，4-default，0-all song，1-album 2-artist， 3-genre
+SETTING_AP_ID_MUSIC_REPEAT_MODE = 2[0,1,2,3]; //循环方式；0-关闭 1-单曲循环 2-全部循环 3-浏览播放
+SETTING_AP_ID_MUSIC_SHUFFLE  = 0[0,16]; //随机播放； 0-关闭 16-开启
+SETTING_AP_ID_FULLSOUND  = 0[0,1]; //fullsound 音效 0-关闭 1-开启 
+SETTING_AP_ID_EQ_SETTING  = 0[0,1,2,3,4,5,6,7]; //EQ音效 0-关闭 1-遥滚 2-放克 3-希普霍普 4-爵士 5-古典 6-电子乐 7-自定义
+SETTING_AP_ID_VOLUME_LIMIT  = 31[0~31,1]; //音量限制 
+SETTING_AP_ID_VOLUME_CURRENT  = 26[0~31,1]; //当前音量
+SETTING_AP_ID_SLIDE_TIME  = 5[2~30,1]; //每张幻灯片播放时间
+SETTING_AP_ID_SLIDE_REPEAT_MODE  = 2[0,2]; //幻灯重复开关；0-关闭 2-全部循环
+SETTING_AP_ID_SLIDE_SHUFFLE  = 0[0,1]; //幻灯随机播放开关；0-关闭 1-开启
+SETTING_AP_ID_VARIABLE_PLAYBACK  = 0[-8~8,1]; //变速播放
+SETTING_AP_ID_POWEROFF_TIMER  = 240[0~240,20]; //省电关机，以半秒为单位；
+SETTING_AP_ID_PLAYING_TIMER  = 0[0~90,30]; //返回正在播放的时间，以半秒为单位；
+SETTING_AP_ID_DARK_LIGHTOFF_TIMER  = 35[0~60,20]; //屏幕变暗到关掉屏幕时间，以半秒为单位，0表示无此功能
+SETTING_AP_ID_SCREEN_LIGHTOFF_TIMER  = 3[0~10,1]; //屏保到关掉屏幕时间，以分钟为单位，0表示无此功能
+SETTING_AP_ID_KEYTONE_ENABLE  = 0[0,1]; //按键音开关，0表示禁止，1表示使能
+SETTING_AP_ID_RECORD_MONITOR  = 0[0,1]; //录音监听开关，0表示禁止，1表示使能
+SETTING_AP_ID_RECORD_MONITOR_MR  = 0[0,1]; //录音中间件输出监听开关，0表示禁止，1表示使能
+SETTING_AP_ID_PA_OUTPUT_MODE  = 1[0,1]; //PA输出模式，0表示非直驱，1表示直驱
+
+//photo ap config参数
+PHOTO_AP_ID_THUMBNAIL = 1[0,1]; //缩略图模块是否支持
+PHOTO_AP_ID_REVOLVE   = 1[0,1]; //图片是否自动旋转
+
+//radio ap config参数
+RADIO_AP_ID_BAND = 0[0,1,2];    //电台默认波段，0表示普通波段，1表示日本波段，2表示欧洲波段
+RADIO_AP_ID_SEEKMODE = 1[0,1];  //默认搜台模式，0表示硬件seek模式，1表示软件seek模式
+
+//fmengine ap config参数
+FMENGINE_AP_ID_SEEKTH = 8[0~127,1];  //搜台门限，范围及默认值视模组而定
+
+//record ap参数
+RECORD_INPUT_SOURCE = 0[0,1,2];              //录音来源:0:mic-in;1:fm-in;2:line-in
+RECORD_FORMAT_TYPE = 0[0,1];                 //录音格式:0-wav; 1-mp3
+RECORD_WAV_ENCODE_TYPE = 0[0,1];             //wav编码格式:0-pcm; 1-adpcm
+RECORD_WAV_BITRATE = 5[5~9,1];                 //wav比特率:5:256kbps; 6:512kbps; 7:768kbps; 8:1024kbps; 9:1536kbps; 
+RECORD_MP3_BITRATE = 1[1~4,1];                 //mp3比特率:1:32kbps; 2:64kbps; 3:128kbps; 4:192kbps;
+RECORD_TRACK_MODE = 0[0,1];                  //自动分曲模式:0-关闭;1-开启
+RECORD_AVR_MODE = 0[0,1];                    //avr模式:0-关闭;1-开启
+RECORD_GAIN_INPUT_LINEIN = 12[0~15,1];         //录音line-in ADC模拟增益:0:14db,1:17db,2:20db,3:21db,4:22db,5:23db,...,12:30db,,13:31db,14:32db,15:33db
+RECORD_GAIN_ADC_LINEIN = 0[0~59,1];         //录音line-in ADC数字增益:0:0db, 每级递增6db
+RECORD_GAIN_INPUT_MIC = 15[0~15,1];          //录音mic-in ADC模拟增益:0:14db,1:17db,2:20db,3:21db,4:22db,5:23db,...,12:30db,,13:31db,14:32db,15:33db
+RECORD_GAIN_ADC_MIC = 25[0~59,1];            //录音mic-in ADC数字增益:0:0db, 每级递增6db
+RECORD_TRACK_LEVEL_BREAKSONG = 80[0~128,1];  //自动分曲电压门槛值:0表示采用初始录音的噪声平均值，非零则-0.5dB一级
+RECORD_TRACK_LEVEL_AVR = 70[0~128,1];        //avr电压门槛值:0表示采用初始录音的噪声平均值，非零则-0.5dB一级
+RECORD_TRACK_DELAY = 3[0~10,1];              //avr延时时间:单位：s
+RECORD_MIC_INPUT_MODE = 0[0,1];            //录音mic-in 输入模式:0:单端输入, 1：差分输入
+RECORD_MIC_NUM = 1[1,2];            	//mic数量: 1:单mic, 2：双mic
+RECORD_2MIC_NR_LEVEL = 10[1,16];             //仅限双MIC：降噪级别参数:0,不降噪,1-16为降噪级别，越大降噪越厉害，默认值为10
+RECORD_2MIC_AGCDB = 0[0,31];                 //仅限双MIC：最大放大幅度：0-31,值越大，声音越大，默认值为0
+RECORD_2MIC_AGCFS = 3[0,31];                 //仅限双MIC：目标幅度:0-31,值越小，声音越大，默认值为3
+
+//usb
+USB_VID = "0x20D6";
+USB_PID = "0x2101";
+INF_UDISK_LABEL = "VOICE";                   //最大11字符
+INF_USB_VENDOR = "ACTIONS";                        //最大8字符
+INF_USB_PRODUCTID = "HS USB FlashDisk";            //最大16字符
+INF_DEVICE_PRODUCER = "Actions Semiconductor";     //最大32字符
+INF_INQUIRY_INFORMATION_FOB = "Huashengdi Tech RecoPro5"; //最大58个字符,分别表示vendor、product、product revision信息，
+                                                           //每条8字节，不足用空格补齐。
+INF_INQUIRY_INFORMATION_CDROM = "ACTIONS USB DISK CDROM  1.00"; //最大58个字符，分别表示vendor、product、product revision信息
+                                                                //分别为8字节、16字节、4字节，不足用空格补齐
+INF_CARD_DISPLAY = "YES";                          //是否显示卡盘，YES：显示，NO:不显示,最大3字符
+
+//music
+MUSIC_ID3_SUPPORT = 1[0,1];       //支持ID3获取功能
+MUSIC_LRC_SUPPORT = 1[0,1];       //支持歌词显示功能
+MUSIC_ALBUM_ART_SUPPORT = 1[0,1]; //支持专辑图片显示功能
+
+//sdk mfp pin config, item total: 32,  valid range GPIO0-GPIO75, if not used, config the value to 255
+MFP_NAND_CE2_PIN{80} = 13[0~255,1];     // nand CE2 pin config
+MFP_NAND_CE3_PIN     = 14[0~255,1];     // nand CE3 pin config
+MFP_NAND_CE4_PIN     = 15[0~255,1];     // nand CE4 pin config
+
+MFP_SPI0_SS_PIN      = 0[0~255,1];      // spi0 ss pin config
+MFP_SPI0_MISO_PIN    = 1[0~255,1];      // spi0 miso pin config
+MFP_SPI0_MOSI_PIN    = 3[0~255,1];      // spi0 mosi pin config
+MFP_SPI0_SCLK_PIN    = 2[0~255,1];      // spi0 sclk pin config
+
+MFP_UART0_TX_PIN     = 18[0~255,1];     // uart0 tx pin config
+MFP_UART0_RX_PIN     = 255[0~255,1];     // uart0 rx pin config
+
+MFP_SD_CLK0_PIN     = 30[0~255,1];     // sd clk0 pin config
+MFP_SD_CLK1_PIN     = 30[0~255,1];     // sd clk1 pin config,双卡方案设clk1，如果是单卡方案，需要设成跟MFP_SD_CLK0_PIN一样的值
+MFP_SD_CMD_PIN      = 32[0~255,1];     // sd cmd pin config
+MFP_SD_DET0_PIN     = 18[0~255,1];     // sd detect pin config
+MFP_SD_DET1_PIN     = 255[0~255,1];     // sd detect pin config
+MFP_SD_D0_PIN       = 33[0~255,1];     // sd data0 pin config
+MFP_SD_D1_PIN       = 29[0~255,1];     // sd data1 pin config
+MFP_SD_D2_PIN       = 28[0~255,1];     // sd data2 pin config
+MFP_SD_D3_PIN       = 27[0~255,1];     // sd data3 pin config
+MFP_SD_RESERVE0     = 255[0~255,1];     // reserve for future
+MFP_SD_RESERVE1     = 255[0~255,1];     // reserve for future
+
+MFP_LCM_RST_PIN     = 21[0~255,1];      //lcd rst pin config
+MFP_LCM_D0_PIN      = 0[0~255,1];       //lcd d0 pin config
+MFP_LCM_D1_PIN      = 1[0~255,1];       //lcd d1 pin config
+MFP_LCM_D2_PIN      = 2[0~255,1];       //lcd d2 pin config
+MFP_LCM_D3_PIN      = 3[0~255,1];       //lcd d3 pin config
+MFP_LCM_D4_PIN      = 4[0~255,1];       //lcd d4 pin config
+MFP_LCM_D5_PIN      = 5[0~255,1];       //lcd d5 pin config
+MFP_LCM_D6_PIN      = 6[0~255,1];       //lcd d6 pin config
+MFP_LCM_D7_PIN      = 7[0~255,1];       //lcd d7 pin config
+MFP_LCM_RS_PIN      = 8[0~255,1];       //lcd rs pin config
+MFP_LCM_CE_PIN      = 43[0~255,1];      //lcd ce pin config
+MFP_LCM_RDB_PIN     = 10[0~255,1];      //lcd rdb pin config
+MFP_LCM_WRB_PIN     = 11[0~255,1];      //lcd wrb pin config
+MFP_LCM_BL_PIN      = 22[0~255,1];      //lcd back light pin config
+MFP_LCM_BL_PWM      = 4[0~5,1];         //lcd back light pwm
+MFP_KEY_LRADC_PIN   = 255[0~255,1];      //key lradc pin config
+MFP_KEY_LRADC       = 1[1~11,1];        //key lradc num
+
+MFP_EARPHONE_DETECT_PIN = 22[0~255,1];  //earphone detect pin 暂时使用ADC
+
+MFP_SWD_MAP          = 255[0~255,1];       // swd mapping config, 0:  GPIO62/63;  1:  GPIO55/56;  2: GPIO16/17;  255: disable EJTAG
+
+// 其他可用于量产启动阶段的配置项，　最多支持32个
+
+// 请谨慎修改pin驱动能力, 一般不建议随意调高, 根据实际硬件, 可以略微调低
+NAND_RD_WR_DQS_DRV_LEVEL = 2[0~7,1];       // nandflash RD/WR/DQS pin driver level 
+NAND_DATA_DRV_LEVEL = 2[0~7,1];            // nandflash DATA pin driver level 
+NAND_ALE_CLE_CE_RB_DRV_LEVEL = 1[0~7,1];   // nandflash ALE/CLE/CE/RB pin driver level 
+
+SYS_COREPLL_SSC_EN = 0[0,1];               // corepll spread spectrum enable or disable,  0: disable; 1: enable
+SYS_DEVPLL_SSC_EN = 0[0,1];                // devpll spread spectrum enable or disable,  0: disable; 1: enable
+
+CARD_CLK_DRV_LEVEL = 5[0~7,1];             // card clock pin driver level 
+CARD_CMD_DRV_LEVEL = 3[0~7,1];             // card command pin driver level 
+CARD_DATA_DRV_LEVEL = 3[0~7,1];            // card data pin driver level 
+CARD_DATA_WIDTH = 4[0~8,1];                // card data width 
+CARD_CONTROLER_INDEX = 0[0~1,1];           // card controler index
+
+MFP_FM_I2C_SCL_PIN = 24[0~255,1];		//fm i2c-scl pin config
+MFP_FM_I2C_SDA_PIN = 25[0~255,1];		//fm i2c-sda pin config
+//bluetooth
+BTSTACK_DEVICE_NAME             = "us215a蓝牙发射机";  //经典蓝牙设备名称，最大30字节
+BTSTACK_DEVICE_ADDR_BYTE05       = 0[0~255,1];           //设备地址高3字节，低3字节一般在量产时决定 0X00e04c
+BTSTACK_DEVICE_ADDR_BYTE04       = 224[0~255,1];            //设备地址高3字节，低3字节一般在量产时决定
+BTSTACK_DEVICE_ADDR_BYTE03       = 76[0~255,1];           //设备地址高3字节，低3字节一般在量产时决定
+//BTSTACK_CLASS_MAIN_SERVER       = 36[0~255,1];        //高字节表示major service，中字节表示major device，低字节表示minor device 0X240404
+//BTSTACK_CLASS_MAIN_DEVICE       = 4[0~255,1];        //高字节表示major service，中字节表示major device，低字节表示minor device
+//BTSTACK_CLASS_MINOR_SERVER      = 4[0~255,1];        //高字节表示major service，中字节表示major device，低字节表示minor device
+BTSTACK_LINKKEY_MISS_REJECT = 0[0,1];        //回连时，倘若手机取消配对了，则停止连接 ,0表示默认行为，1表示不弹出
+BTSTACK_AVRCP_VOLUME_SYNC   = 1[0,1];          //是否支持AVRCP音量同步功能
+BTSTACK_SUPPORT_A2DP        = 1[0,1];               //支持a2dp电话服务:0-不支持,1-支持
+BTSTACK_FIX_PIN_CODE        = "0000";  //最大15字符
+BTSTACK_OUTPUT_POWER_VALUE         = 7[1~7,1];    //蓝牙控制器发射功率，BT内部值，
+BTSTACK_ENABLE_AUTO_CONNECT        = 1[0,1];    //支持自动回连功能:0-不支持,1-支持
+BTSTACK_AUTO_CONNECT_COUNT_TIMEOUT = 8[0~99,1]; //超时断开后自动回连次数，0表示一直回连，1~15表示有限次
+BTSTACK_AUTO_CONNECT_COUNT_STARTUP = 5[0~15,1]; //开机后第一次进入自动回连次数，0表示一直回连，1~15表示有限次
+BTSTACK_AUTO_CONNECT_COUNT_MODE    = 5[0~15,1]; //切MODE键进入蓝牙自动回连次数，0表示一直回连，1~15表示有限次
+BTSTACK_AUTO_CONNECT_INTERVAL      = 46[1~60,1];//自动回连时间间隔，单位0.5秒
+BTMODULE_DEFAULT_BAUDRATE          = 6[0~12,1]; //默认波特率;6 为115200
+
+CFG_POWERON_BT_UPGRADE_SUPPORT = 1[0,1];       //支持开机自动升级蓝牙模组功能
+CFG_POWERON_BT_UPGRADE_MODE = 0[0,1];          //开机升级蓝牙模组模式：0-非产线模式，升级后删除升级文件；1-产线模式，升级后保留卡上升级文件
+SETTING_AP_SCREEN_MODE  = 0[0,1]; //0-普通，1-黑底
+SETTING_LOGO_INDEX  = 0[0,1]; //0-zhongxin,1-jnn
+                                                                                                        

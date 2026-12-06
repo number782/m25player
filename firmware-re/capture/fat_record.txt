@@ -1,0 +1,11 @@
+Hidden (256) does not match sectors (126)
+ Volume in drive : is VOICE
+ Volume Serial Number is EC95-4FBB
+Directory for ::/RECORD
+
+.            <DIR>     2026-09-17  14:37 
+..           <DIR>     2026-09-17  14:37 
+202609~1 WAV     82432 2026-09-19   1:14  20260919011442.WAV
+        3 files              82 432 bytes
+                      4 190 519 296 bytes free
+

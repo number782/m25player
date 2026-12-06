@@ -1,0 +1,176 @@
+openjdk version "27.0.1.1" 2026-11-17
+OpenJDK Runtime Environment (build 27.0.1.1)
+OpenJDK 64-Bit Server VM (build 27.0.1.1, mixed mode)
+INFO  Using log config file: jar:file:/opt/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/andrew/.config/ghidra/ghidra_12.2_DEV/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/andrew/.config/ghidra/ghidra_12.2_DEV/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (2743 ms) (ClassSearcher)  
+WARNING: Final field name in class ghidra.util.charset.CharsetInfo has been mutated reflectively by class com.google.gson.internal.bind.ReflectiveTypeAdapterFactory$2 in unnamed module @2fb3536e (file:/opt/ghidra/Ghidra/Framework/Generic/lib/gson-2.13.2.jar)
+WARNING: Use --enable-final-field-mutation=ALL-UNNAMED to avoid a warning
+WARNING: Mutating final fields will be blocked in a future release unless final field mutation is enabled
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 113 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 113 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (7213 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 188 extension points (87 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Swift/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/andrew/Projects/mp3/firmware-re/src/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating temporary project: /home/andrew/Projects/mp3/firmware-re/work/ghidra/atj2157 (HeadlessAnalyzer)  
+INFO  Creating project: /home/andrew/Projects/mp3/firmware-re/work/ghidra/atj2157 (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /home/andrew/Projects/mp3/firmware-re/work/ghidra/atj2157 (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///home/andrew/Projects/mp3/firmware-re/work/uhost/UHOST.DRV.elf (HeadlessAnalyzer)  
+WARN  Using unknown opinion: Executable and Linking Format (ELF), ARM:LE:32:v7:default (LcsHintLoadSpecChooser)  
+INFO  Using Loader: Executable and Linking Format (ELF) (ProgramLoader)  
+INFO  Using Language/Compiler: ARM:LE:32:v7:default (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///home/andrew/Projects/mp3/firmware-re/work/uhost/UHOST.DRV.elf?MD5=bb7e238630a40043a0ff05dfe868fe23...
+Truncating block load for segment_1 which exceeds file length
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///home/andrew/Projects/mp3/firmware-re/work/uhost/UHOST.DRV.elf (HeadlessAnalyzer)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+INFO  Packed database cache: /var/tmp/andrew-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib (ApplyDataArchiveAnalyzer)  
+INFO  No functions detected that make variadic function calls with format strings containing format specifiers (FormatStringAnalyzer)  
+INFO  -----------------------------------------------------
+    ARM Constant Reference Analyzer            0.039 secs
+    ARM Symbol                                 0.001 secs
+    ASCII Strings                              0.624 secs
+    Apply Data Archives                        1.030 secs
+    Call Convention ID                         0.000 secs
+    Call-Fixup Installer                       0.002 secs
+    Create Address Tables                      0.037 secs
+    Create Address Tables - One Time           0.017 secs
+    Create Function                            0.000 secs
+    DWARF                                      0.004 secs
+    Data Reference                             0.038 secs
+    Decompiler Switch Analysis                 0.001 secs
+    Demangler GNU                              0.029 secs
+    Disassemble Entry Points                   0.059 secs
+    Embedded Media                             0.015 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.108 secs
+    Function Start Pre Search                  0.013 secs
+    Function Start Search                      0.146 secs
+    Function Start Search After Code           0.000 secs
+    Function Start Search After Data           0.007 secs
+    Non-Returning Functions - Discovered       0.000 secs
+    Non-Returning Functions - Known            0.002 secs
+    Reference                                  0.017 secs
+    Shared Return Calls                        0.001 secs
+    Source Language Support                    0.003 secs
+    Stack                                      0.009 secs
+    Subroutine References                      0.003 secs
+    Variadic Function Signature Override       0.018 secs
+-----------------------------------------------------
+     Total Time   2 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///home/andrew/Projects/mp3/firmware-re/work/uhost/UHOST.DRV.elf (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DumpEntry.java  (HeadlessAnalyzer)  
+ERROR DumpEntry.java:14: error: cannot find symbol
+            .getInstructions(currentProgram.getEntryPoint(), true);
+                                           ^
+  symbol:   method getEntryPoint()
+  location: variable currentProgram of type ghidra.program.model.listing.Program
+DumpEntry.java:18: error: cannot find symbol
+        Function f = getFunctionAt(currentProgram.getEntryPoint());
+                                                 ^
+  symbol:   method getEntryPoint()
+  location: variable currentProgram of type ghidra.program.model.listing.Program
+DumpEntry.java:21: error: cannot find symbol
+        Decompiler decomp = new Decompiler();
+        ^
+  symbol:   class Decompiler
+  location: class DumpEntry
+DumpEntry.java:21: error: cannot find symbol
+        Decompiler decomp = new Decompiler();
+                                ^
+  symbol:   class Decompiler
+  location: class DumpEntry
+DumpEntry.java:22: error: cannot find symbol
+        DecompMgrOptions opts = new DecompMgrOptions();
+        ^
+  symbol:   class DecompMgrOptions
+  location: class DumpEntry
+DumpEntry.java:22: error: cannot find symbol
+        DecompMgrOptions opts = new DecompMgrOptions();
+                                    ^
+  symbol:   class DecompMgrOptions
+  location: class DumpEntry
+DumpEntry.java:26: error: cannot find symbol
+        DecompManager mgr = new DecompManager();
+        ^
+  symbol:   class DecompManager
+  location: class DumpEntry
+DumpEntry.java:26: error: cannot find symbol
+        DecompManager mgr = new DecompManager();
+                                ^
+  symbol:   class DecompManager
+  location: class DumpEntry
+DumpEntry.java:29: error: cannot find symbol
+        for (DecompResult r : mgr.getDecompResults())
+             ^
+  symbol:   class DecompResult
+  location: class DumpEntry
+skipping /home/andrew/Projects/mp3/firmware-re/src/ghidra_scripts/DumpEntry.java
+ (HeadlessAnalyzer)  
+ERROR REPORT SCRIPT ERROR: DumpEntry.java : The class could not be found. It must be the public class of the .java file: DumpEntry not found by baa5b31c [1] (HeadlessAnalyzer) ghidra.app.script.GhidraScriptLoadException: The class could not be found. It must be the public class of the .java file: DumpEntry not found by baa5b31c [1]
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:114)
+	at ghidra.app.util.headless.HeadlessAnalyzer.runScriptsList(HeadlessAnalyzer.java:929)
+	at ghidra.app.util.headless.HeadlessAnalyzer.analyzeProgram(HeadlessAnalyzer.java:1107)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processFileWithImport(HeadlessAnalyzer.java:1606)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithLoader(HeadlessAnalyzer.java:1770)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1705)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processWithImport(HeadlessAnalyzer.java:1795)
+	at ghidra.app.util.headless.HeadlessAnalyzer.processLocal(HeadlessAnalyzer.java:464)
+	at ghidra.app.util.headless.AnalyzeHeadless.launch(AnalyzeHeadless.java:211)
+	at ghidra.GhidraLauncher.launch(GhidraLauncher.java:78)
+	at ghidra.Ghidra.main(Ghidra.java:41)
+Caused by: java.lang.ClassNotFoundException: DumpEntry not found by baa5b31c [1]
+	at org.apache.felix.framework.BundleWiringImpl.findClassOrResourceByDelegation(BundleWiringImpl.java:1591)
+	at org.apache.felix.framework.BundleWiringImpl.access$300(BundleWiringImpl.java:79)
+	at org.apache.felix.framework.BundleWiringImpl$BundleClassLoader.loadClass(BundleWiringImpl.java:1976)
+	at java.base/java.lang.ClassLoader.loadClass(ClassLoader.java:502)
+	at org.apache.felix.framework.Felix.loadBundleClass(Felix.java:2116)
+	at org.apache.felix.framework.BundleImpl.loadClass(BundleImpl.java:986)
+	at ghidra.app.script.JavaScriptProvider.loadClass(JavaScriptProvider.java:166)
+	at ghidra.app.script.JavaScriptProvider.getScriptInstance(JavaScriptProvider.java:97)
+	... 10 more
+ 
+INFO  ANALYZING changes made by post scripts: file:///home/andrew/Projects/mp3/firmware-re/work/uhost/UHOST.DRV.elf (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///home/andrew/Projects/mp3/firmware-re/work/uhost/UHOST.DRV.elf (HeadlessAnalyzer)  
+INFO  /UHOST.DRV.elf: file created (andrew) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /UHOST.DRV.elf (atj2157:/UHOST.DRV.elf) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

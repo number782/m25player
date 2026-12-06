@@ -1,0 +1,12 @@
+Hidden (256) does not match sectors (126)
+ Volume in drive : is VOICE
+ Volume Serial Number is EC95-4FBB
+Directory for ::/
+
+MUSIC    LIB   1536000 2026-09-18  17:54  MUSIC.LIB
+EBOOK    LIB    384000 2026-09-18  17:54  EBOOK.LIB
+M3U      LIB   1485312 2026-09-18  17:54  M3U.LIB
+RECORD       <DIR>     2026-09-17  14:37  RECORD
+        4 files           3 405 312 bytes
+                      4 190 519 296 bytes free
+

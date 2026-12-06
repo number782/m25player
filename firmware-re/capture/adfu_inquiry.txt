@@ -1,0 +1,6 @@
+found 10d6:10d6 bcdDevice=1.00 -> ADFU mode
+bulk endpoints: IN 0x81 OUT 0x02 (interface 0)
+--> USBC tag=0 cdb_len=6 data_len=36 recv=1 cdb: 12 00 00 00 24 00
+inquiry tag=0: rejected, status=2
+--> USBC tag=1 cdb_len=6 data_len=36 recv=1 cdb: 12 00 00 00 24 00
+inquiry tag=1: rejected, status=2

@@ -1,0 +1,501 @@
+openjdk version "27.0.1.1" 2026-11-17
+OpenJDK Runtime Environment (build 27.0.1.1)
+OpenJDK 64-Bit Server VM (build 27.0.1.1, mixed mode)
+INFO  Using log config file: jar:file:/opt/ghidra/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/andrew/.config/ghidra/ghidra_12.2_DEV/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/andrew/.config/ghidra/ghidra_12.2_DEV/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (3319 ms) (ClassSearcher)  
+WARNING: Final field name in class ghidra.util.charset.CharsetInfo has been mutated reflectively by class com.google.gson.internal.bind.ReflectiveTypeAdapterFactory$2 in unnamed module @2fb3536e (file:/opt/ghidra/Ghidra/Framework/Generic/lib/gson-2.13.2.jar)
+WARNING: Use --enable-final-field-mutation=ALL-UNNAMED to avoid a warning
+WARNING: Mutating final fields will be blocked in a future release unless final field mutation is enabled
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Loaded 113 trusted CA certificate(s) from /etc/ssl/certs/ca-certificates.crt (UnixSystemTrustKeyStoreUtil)  
+INFO  Loaded 113 trusted CA certificates from the OS trust store. (DefaultTrustManagerFactory)  
+INFO  Loaded 113 trusted CA certificates from the Java default trust store. (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (8363 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 188 extension points (87 false positives) (ClassSearcher)  
+INFO  HEADLESS Script Paths:
+    /opt/ghidra/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/DATA/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/JVM/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Swift/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/VersionTracking/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PyGhidra/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Base/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/Atmel/ghidra_scripts
+    /opt/ghidra/Ghidra/Debug/Debugger/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/andrew/Projects/mp3/firmware-re/src/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FunctionID/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/PDB/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/8051/ghidra_scripts
+    /opt/ghidra/Ghidra/Processors/PIC/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/FileFormats/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BSim/ghidra_scripts
+    /opt/ghidra/Ghidra/Features/BytePatterns/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating temporary project: /home/andrew/Projects/mp3/firmware-re/work/ghidra/drv_lcd (HeadlessAnalyzer)  
+INFO  Creating project: /home/andrew/Projects/mp3/firmware-re/work/ghidra/drv_lcd (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /home/andrew/Projects/mp3/firmware-re/work/ghidra/drv_lcd (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///home/andrew/Projects/mp3/firmware-re/work/drv_lcd/DRV_LCD.elf (HeadlessAnalyzer)  
+WARN  Using unknown opinion: Executable and Linking Format (ELF), ARM:LE:32:v7:default (LcsHintLoadSpecChooser)  
+INFO  Using Loader: Executable and Linking Format (ELF) (ProgramLoader)  
+INFO  Using Language/Compiler: ARM:LE:32:v7:default (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///home/andrew/Projects/mp3/firmware-re/work/drv_lcd/DRV_LCD.elf?MD5=017ab8df74815c777f078922711f452b...
+Truncating block load for segment_1 which exceeds file length
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  ANALYZING all memory and code: file:///home/andrew/Projects/mp3/firmware-re/work/drv_lcd/DRV_LCD.elf (HeadlessAnalyzer)  
+INFO  Unable to find DWARF information, skipping DWARF analysis (DWARFAnalyzer)  
+INFO  Packed database cache: /var/tmp/andrew-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: generic_clib (ApplyDataArchiveAnalyzer)  
+INFO  No functions detected that make variadic function calls with format strings containing format specifiers (FormatStringAnalyzer)  
+INFO  -----------------------------------------------------
+    ARM Constant Reference Analyzer            0.130 secs
+    ARM Symbol                                 0.000 secs
+    ASCII Strings                              0.665 secs
+    Apply Data Archives                        0.784 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.003 secs
+    Create Address Tables                      0.006 secs
+    Create Address Tables - One Time           0.003 secs
+    Create Function                            0.030 secs
+    DWARF                                      0.004 secs
+    Data Reference                             0.008 secs
+    Decompiler Switch Analysis                 0.450 secs
+    Demangler GNU                              0.024 secs
+    Disassemble                                0.349 secs
+    Disassemble Entry Points                   0.097 secs
+    Embedded Media                             0.010 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.041 secs
+    Function Start Pre Search                  0.010 secs
+    Function Start Search                      0.737 secs
+    Function Start Search After Code           0.028 secs
+    Function Start Search After Data           0.021 secs
+    Function Start Search delayed - One Time   0.006 secs
+    Non-Returning Functions - Discovered       0.006 secs
+    Non-Returning Functions - Known            0.002 secs
+    Reference                                  0.011 secs
+    Shared Return Calls                        0.010 secs
+    Source Language Support                    0.003 secs
+    Stack                                      0.073 secs
+    Subroutine References                      0.009 secs
+    Variadic Function Signature Override       0.030 secs
+-----------------------------------------------------
+     Total Time   3 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///home/andrew/Projects/mp3/firmware-re/work/drv_lcd/DRV_LCD.elf (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DumpAll.java  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/andrew/Projects/mp3/firmware-re/src/ghidra_scripts/DumpAll.java (HeadlessAnalyzer)  
+
+void entry(uint param_1)
+
+{
+  uint *puVar1;
+  
+  puVar1 = DAT_00119890;
+  *DAT_00119890 = *DAT_00119890 & DAT_00119894 | 1;
+  puVar1[5] = param_1;
+  FUN_00119d94(2,0,0,0x1e);
+  return;
+}
+
+
+void FUN_00119726(int param_1,int param_2,int param_3)
+
+{
+  uint *puVar1;
+  uint uVar2;
+  
+  if (param_3 == 1) {
+    *DAT_00119890 = *DAT_00119890 & DAT_00119898 | 0x100040;
+    for (uVar2 = 0; puVar1 = DAT_00119890, (int)uVar2 < param_2; uVar2 = uVar2 + 1 & 0xffff) {
+      DAT_00119890[4] = 0;
+      puVar1[5] = (uint)*(byte *)(param_1 + uVar2);
+    }
+  }
+  else if (param_2 % 2 == 0) {
+    *DAT_00119890 = *DAT_00119890 & DAT_0011989c | 0x40;
+    for (uVar2 = 0; (int)uVar2 < param_2; uVar2 = uVar2 + 2 & 0xffff) {
+      DAT_00119890[5] =
+           (*(byte *)(param_1 + uVar2) & 0xf8) * 0x10000 +
+           ((*(byte *)(param_1 + uVar2) & 7) * 8 + (uint)(*(byte *)(param_1 + uVar2 + 1) >> 5)) *
+           0x400 + (*(byte *)(param_1 + uVar2 + 1) & 0x1f) * 8;
+    }
+  }
+  return;
+}
+
+
+void FUN_001197d4(undefined4 param_1,uint param_2)
+
+{
+  uint uVar1;
+  
+  FUN_00119b7c();
+  uVar1 = *DAT_001198a0;
+  *DAT_001198a0 = uVar1 & 0xfffffecc | 1;
+  FUN_00119726(param_1,(param_2 & 0x7fff) << 1,0);
+  *DAT_001198a0 = uVar1;
+  FUN_00119baa();
+  return;
+}
+
+
+void FUN_00119814(ushort *param_1,int param_2)
+
+{
+  uint uVar1;
+  uint uVar2;
+  
+  FUN_00119b7c();
+  uVar1 = *DAT_001198a0;
+  *DAT_001198a0 = uVar1 & 0xfffffefc | 1;
+  entry(0x2e);
+  *DAT_00119890 = *DAT_00119890 & DAT_001198a4 | 0x40;
+  for (uVar2 = 0; (int)uVar2 < param_2; uVar2 = uVar2 + 1 & 0xffff) {
+    *param_1 = ((byte)DAT_00119890[5] & 0xf8) << 8 | ((byte)DAT_00119890[5] & 0xfc) << 3 |
+               (ushort)(byte)((byte)DAT_00119890[5] >> 3);
+    param_1 = param_1 + 1;
+  }
+  *DAT_001198a0 = uVar1;
+  FUN_00119baa();
+  return;
+}
+
+
+void FUN_001198a8(void)
+
+{
+  int iVar1;
+  int iVar2;
+  
+  iVar1 = DAT_001199bc;
+  *(uint *)(DAT_001199bc + 4) = (*(uint *)(DAT_001199bc + 4) & 0xffffffe0) + 2;
+  iVar2 = DAT_001199bc;
+  *(uint *)(DAT_001199bc + 8) = (*(uint *)(iVar1 + 8) & 0xffffffe0) + 2;
+  iVar1 = DAT_001199bc;
+  *(uint *)(DAT_001199bc + 0xc) = (*(uint *)(iVar2 + 0xc) & 0xffffffe0) + 2;
+  iVar2 = DAT_001199bc;
+  *(uint *)(DAT_001199bc + 0x10) = (*(uint *)(iVar1 + 0x10) & 0xffffffe0) + 2;
+  iVar1 = DAT_001199bc;
+  *(uint *)(DAT_001199bc + 0x14) = (*(uint *)(iVar2 + 0x14) & 0xffffffe0) + 2;
+  iVar2 = DAT_001199bc;
+  *(uint *)(DAT_001199bc + 0x18) = (*(uint *)(iVar1 + 0x18) & 0xffffffe0) + 2;
+  iVar1 = DAT_001199bc;
+  *(uint *)(DAT_001199bc + 0x1c) = (*(uint *)(iVar2 + 0x1c) & 0xffffffe0) + 2;
+  iVar2 = DAT_001199bc;
+  *(uint *)(DAT_001199bc + 0x20) = (*(uint *)(iVar1 + 0x20) & 0xffffffe0) + 2;
+  iVar1 = DAT_001199bc;
+  *(uint *)(DAT_001199bc + 0x24) = (*(uint *)(iVar2 + 0x24) & 0xffffffe0) + 2;
+  iVar2 = DAT_001199bc;
+  *(uint *)(DAT_001199bc + 0x2c) = (*(uint *)(iVar1 + 0x2c) & 0xffffffe0) + 2;
+  iVar1 = DAT_001199bc;
+  *(uint *)(DAT_001199bc + 0x30) = (*(uint *)(iVar2 + 0x30) & 0xffffffe0) + 2;
+  *(undefined4 *)(iVar1 + 0xb0) = 0x40;
+  return;
+}
+
+
+void FUN_00119936(void)
+
+{
+  *DAT_001199c0 = *DAT_001199c0 & 0xefffffff;
+  *DAT_001199c4 = *DAT_001199c4 & 0xfffff7ff;
+  return;
+}
+
+
+void FUN_0011994e(void)
+
+{
+  *DAT_001199c0 = *DAT_001199c0 | 0x10000000;
+  *DAT_001199c4 = *DAT_001199c4 | 0x800;
+  return;
+}
+
+
+void FUN_00119966(int param_1)
+
+{
+  uint uVar1;
+  
+  *DAT_001199c8 = (byte)param_1;
+  if (param_1 == 0) {
+    uVar1 = *DAT_001199c0 & 0xfffff8ff;
+  }
+  else {
+    uVar1 = *DAT_001199c0 & 0xfffff8ff | 0x400;
+  }
+  *DAT_001199c0 = uVar1 & DAT_001199cc | DAT_001199d0;
+  if (param_1 == 0) {
+    *DAT_001199d4 = 0x9600;
+    *DAT_001199d8 = 0x20002;
+  }
+  else {
+    *DAT_001199e0 = *(undefined4 *)(DAT_001199dc + (uint)*DAT_001199c8 * 4);
+    *DAT_001199d8 = 0x4000400;
+  }
+  return;
+}
+
+
+void FUN_001199e4(uint param_1,undefined4 param_2,undefined4 param_3)
+
+{
+  int iVar1;
+  
+  iVar1 = DAT_00119b64;
+  if (*DAT_00119b5c == '\0') {
+    if ((param_1 < 0x200000) || (0x207fff < param_1)) {
+      if ((param_1 < 0x300000) || (0x307fff < param_1)) {
+        if ((0x307fff < param_1) && (param_1 < 0x20000001)) {
+          param_1 = (param_1 & 0x1ffff) + 0x100000;
+        }
+      }
+      else {
+        param_1 = param_1 + 0x17d00000;
+      }
+    }
+    else {
+      param_1 = param_1 + 0xfe00000;
+    }
+    *DAT_00119b60 = param_1;
+  }
+  else {
+    *(uint *)(DAT_00119b64 + 8) = param_1;
+    *(undefined4 *)(iVar1 + 0xc) = param_2;
+    *(undefined4 *)(iVar1 + 0x10) = param_3;
+  }
+  return;
+}
+
+
+undefined4 FUN_00119a36(int param_1)
+
+{
+  uint *puVar1;
+  int iVar2;
+  undefined4 uVar3;
+  
+  uVar3 = FUN_00119d94(0,0,0,0x2d);
+  *DAT_00119b68 = uVar3;
+  puVar1 = DAT_00119b6c;
+  *DAT_00119b6c = *DAT_00119b6c & 0xffe3ffff | 0x8200081;
+  puVar1[9] = puVar1[9] | 0x80000000;
+  if (*DAT_00119b5c == '\0') {
+    if (param_1 == 0) {
+      FUN_001199e4(DAT_00119b70,0);
+    }
+    else if (param_1 == 1) {
+      FUN_001199e4(DAT_00119b74,0);
+    }
+    *(uint **)(DAT_00119b60 + 8) = DAT_00119b6c + 5;
+    iVar2 = DAT_00119b78;
+    *(undefined4 *)(DAT_00119b78 + 0x200) = 0x9600;
+    *(uint *)(iVar2 + 0x204) = *(uint *)(iVar2 + 0x204) | 1;
+  }
+  else {
+    *(uint *)(DAT_00119b64 + 4) = *(uint *)(DAT_00119b64 + 4) | 1;
+  }
+  FUN_00119936();
+  *DAT_00119b6c = *DAT_00119b6c | 0x1000000;
+  if (*DAT_00119b5c == '\0') {
+    do {
+    } while ((*(uint *)(DAT_00119b60 + -4) & 1) != 0);
+  }
+  else {
+    do {
+    } while ((*(uint *)(DAT_00119b64 + 4) & 1) != 0);
+  }
+  do {
+  } while ((DAT_00119b6c[9] & 0x80000000) == 0);
+  FUN_0011994e();
+  DAT_00119b6c[9] = DAT_00119b6c[9] | 0x80000000;
+  FUN_00119d94(*DAT_00119b68,0,0,0x2e);
+  return 1;
+}
+
+
+void FUN_00119b2c(int param_1,int param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = DAT_00119b64;
+  if (*DAT_00119b5c == '\0') {
+    *(int *)(DAT_00119b60 + 0x10) = param_1 * 2;
+  }
+  else {
+    *(int *)(DAT_00119b64 + 0x18) = param_1 * 4;
+    *(int *)(iVar1 + 0x14) = param_2 * 4 | param_2 << 0x12;
+  }
+  return;
+}
+
+
+void FUN_00119b7c(void)
+
+{
+  undefined4 uVar1;
+  
+  if (*DAT_00119d80 == '\0') {
+    uVar1 = FUN_00119d94(0,0,0,0x2d);
+    *DAT_00119d84 = uVar1;
+    FUN_001198a8();
+    FUN_00119936();
+  }
+  *DAT_00119d80 = *DAT_00119d80 + '\x01';
+  return;
+}
+
+
+void FUN_00119baa(void)
+
+{
+  char *pcVar1;
+  
+  pcVar1 = DAT_00119d80;
+  *DAT_00119d80 = *DAT_00119d80 + -1;
+  if (*pcVar1 == '\0') {
+    FUN_0011994e();
+    FUN_00119d94(*DAT_00119d84,0,0,0x2e);
+  }
+  else if (*DAT_00119d80 < '\0') {
+    *DAT_00119d80 = '\0';
+  }
+  return;
+}
+
+
+void FUN_00119be4(char *param_1)
+
+{
+  char cVar1;
+  char cVar2;
+  char cVar3;
+  char cVar4;
+  undefined4 local_28;
+  
+  local_28 = 0;
+  FUN_00119b7c();
+  cVar2 = *param_1;
+  cVar1 = *param_1 + param_1[4] + -1;
+  cVar3 = param_1[2];
+  cVar4 = param_1[2] + param_1[6] + -1;
+  if (*DAT_00119d88 != '\x03') {
+    if (*DAT_00119d88 == '\x05') {
+      cVar2 = param_1[2];
+      cVar1 = param_1[2] + param_1[6] + -1;
+      cVar3 = *param_1;
+      cVar4 = *param_1 + param_1[4] + -1;
+    }
+    else if (*DAT_00119d88 == '\x02') {
+      cVar3 = -0x60 - ((char)*(undefined2 *)(param_1 + 2) + (char)*(undefined2 *)(param_1 + 6));
+      cVar4 = -0x61 - (char)*(undefined2 *)(param_1 + 2);
+    }
+  }
+  entry(0x2a);
+  local_28._0_2_ = CONCAT11(cVar2,(undefined1)local_28);
+  local_28 = CONCAT13(cVar1,(undefined3)local_28);
+  FUN_00119726(&local_28,4,1);
+  entry(0x2b);
+  local_28._0_2_ = CONCAT11(cVar3,(undefined1)local_28);
+  local_28 = CONCAT13(cVar4,(undefined3)local_28);
+  FUN_00119726(&local_28,4,1);
+  entry(0x2c);
+  FUN_00119baa();
+  return;
+}
+
+
+void FUN_00119cc0(byte param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
+
+{
+  byte *pbVar1;
+  undefined4 local_18;
+  
+  local_18 = param_4;
+  FUN_00119b7c();
+  entry(0x36);
+  pbVar1 = DAT_00119d8c;
+  *DAT_00119d8c = param_1;
+  if (*pbVar1 < 6) {
+                    /* WARNING: Could not recover jumptable at 0x00119cdc. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+    (*(code *)(&switchD_00119cdc::switchdataD_00119ce0 +
+              (uint)(&switchD_00119cdc::switchdataD_00119ce0)[*pbVar1] * 2))();
+    return;
+  }
+  FUN_00119726(&local_18,1);
+  FUN_00119baa();
+  return;
+}
+
+
+void FUN_00119d42(int param_1)
+
+{
+  uint uVar1;
+  
+  for (uVar1 = 1; (uVar1 < 0xd && (0x1e < param_1 / (int)uVar1)); uVar1 = uVar1 + 1 & 0xff) {
+  }
+  if (0xc < uVar1) {
+    uVar1 = 0xc;
+  }
+  *(uint *)(DAT_00119d90 + 0x34) = *(uint *)(DAT_00119d90 + 0x34) & 0xfffffcf0 | 0x200 | uVar1 - 1;
+  return;
+}
+
+WARN  Decompiling 00119d94, pcode error at 00119dcc: Could not follow disassembly flow into non-existing memory at 00119dcc (DecompileCallback)  
+
+/* WARNING: Control flow encountered bad instruction data */
+
+void FUN_00119d94(void)
+
+{
+  software_interrupt(0xf);
+  software_interrupt(0xb);
+  software_interrupt(0x41);
+  software_interrupt(0x11);
+  software_interrupt(6);
+  software_interrupt(2);
+  software_interrupt(0x41);
+  software_interrupt(0x40);
+  software_interrupt(0x40);
+  software_interrupt(0x42);
+  software_interrupt(0x40);
+  software_interrupt(0x10);
+  software_interrupt(7);
+  software_interrupt(9);
+  software_interrupt(10);
+  software_interrupt(8);
+  software_interrupt(1);
+  software_interrupt(0x41);
+  software_interrupt(0x43);
+  software_interrupt(0x45);
+  software_interrupt(0);
+                    /* WARNING: Bad instruction - Truncating control flow here */
+  halt_baddata();
+}
+
+INFO  ANALYZING changes made by post scripts: file:///home/andrew/Projects/mp3/firmware-re/work/drv_lcd/DRV_LCD.elf (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///home/andrew/Projects/mp3/firmware-re/work/drv_lcd/DRV_LCD.elf (HeadlessAnalyzer)  
+INFO  /DRV_LCD.elf: file created (andrew) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /DRV_LCD.elf (drv_lcd:/DRV_LCD.elf) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

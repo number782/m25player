@@ -1,0 +1,9 @@
+found 10d6:10d6 bcdDevice=1.00 -> ADFU mode
+bulk endpoints: IN 0x81 OUT 0x02 (interface 0)
+--> USBC tag=0 cdb_len=16 data_len=18 recv=1 cdb: cc 00 00 00 00 00 00 12 00 00 00 00 00 00 00 00
+<-- data (18 bytes):
+00 43 41 44 46 55 44 30 51 41 00 00 00 00 00 00   |
+00 00 
+  ascii: .CADFUD0QA........
+<-- USBS tag=0 (sent 0) residue=0 status=0
+ADFUD present, chip id 0x3051 -> ATJ2157 (ARM)

@@ -1,0 +1,4 @@
+found 20d6:2101 bcdDevice=1.00 -> mass-storage mode
+bulk endpoints: IN 0x81 OUT 0x02 (interface 0)
+kernel driver active -> detaching (the FAT volume will disappear)
+--> USBC tag=0 cdb_len=16 data_len=11 recv=1 cdb: cc 00 00 00 00 00 00 0b 00 00 00 00 00 00 00 00

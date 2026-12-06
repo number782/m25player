@@ -1,0 +1,3 @@
+found 20d6:2101 bcdDevice=1.00 -> mass-storage mode
+--> USBC tag=0 cdb_len=16 data_len=11 recv=1 cdb: cc 00 00 00 00 00 00 0b 00 00 00 00 00 00 00 00
+  OUT failed: Input/Output Error
